@@ -372,7 +372,7 @@ td.num, th.num {
       </div>
     </details>
 
-    <p class="note">Source: <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index">Artificial Analysis Intelligence Index</a> v5.0, retrieved 1 December 2026. Scores are not comparable with the v4.3.2 versions of this chart: v5.0 runs nine evaluations, dropping GDPval-AA, SciCode and long-context reasoning, replacing Humanity’s Last Exam and CritPt with HLE-Diamond and CritPt v2 (hard subset), and adding FrontierCode 2.0 and Terminal-Bench-Science 0.1. Most models score lower under v5.0 and spend roughly twice the tokens per task. Output tokens per task counts reasoning plus answer tokens. Connected points are the same model at different reasoning-effort settings. Use the legend to isolate a lab: hover to preview, click to keep it, click again to release. Several can be held at once. Models without a v5.0 score are left off until Artificial Analysis rescores them: all of Claude Sonnet 5 and GPT-5.6 Sol; GPT-6 Sol and Claude Opus 5 below max; Grok 4.6 at low, medium and high; GPT-5.6 Terra (high, xhigh); Claude Fable 5, Claude Opus 4.8, Muse Spark 1.2, Muse Spark 1.3 (xhigh), GLM-5.2, Kimi K3 and Qwen3.8 2.4T A95B. Gemini 3.8 Flash (low) has a v5.0 score and no published token measurement yet; GPT-5.5 Pro has neither.</p>
+    <p class="note">Source: <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index">Artificial Analysis Intelligence Index</a> v5.0, retrieved 3 December 2026. Scores are not comparable with the v4.3.2 versions of this chart: v5.0 runs nine evaluations, dropping GDPval-AA, SciCode and long-context reasoning, replacing Humanity’s Last Exam and CritPt with HLE-Diamond and CritPt v2 (hard subset), and adding FrontierCode 2.0 and Terminal-Bench-Science 0.1. Most models score lower under v5.0 and spend roughly twice the tokens per task. Output tokens per task counts reasoning plus answer tokens. Connected points are the same model at different reasoning-effort settings. Use the legend to isolate a lab: hover to preview, click to keep it, click again to release. Several can be held at once. Models without a v5.0 score are left off until Artificial Analysis rescores them: all of Claude Sonnet 5 and GPT-5.6 Sol; GPT-6 Sol and Claude Opus 5 below max; Grok 4.6 at low, medium and high; GPT-5.6 Terra (high, xhigh); Claude Fable 5, Claude Opus 4.8, Muse Spark 1.2, Muse Spark 1.3 (xhigh), GLM-5.2, Kimi K3 and Qwen3.8 2.4T A95B. Gemini 3.8 Flash (low) has a v5.0 score and no published token measurement yet; GPT-5.5 Pro has neither.</p>
   </main>
 </div>
 
@@ -402,7 +402,9 @@ td.num, th.num {
     Meta:      { light: '#0064e0', dark: '#5aa9ff' },
     Xiaomi:    { light: '#ff6900', dark: '#ff9a4d' },
     // AA's StepFun cyan (#00f5e7) washes out on white, so the light value is darkened.
-    StepFun:   { light: '#00968c', dark: '#00f5e7' }
+    StepFun:   { light: '#00968c', dark: '#00f5e7' },
+    // AA's Amazon orange (#ff9900), darkened slightly for white.
+    Amazon:    { light: '#d98200', dark: '#ff9900' }
   };
 
   var FONT_UI = '-apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", sans-serif';
@@ -874,7 +876,8 @@ document.addEventListener('DOMContentLoaded', function () {
       { x: 58464, y: 31.03, label: 'Grok 4.6 (xhigh)', provider: 'SpaceXAI', al: 'bottom', ao: 8 },
       { x: 121073, y: 29.94, label: 'MiMo-V2.6-Pro', provider: 'Xiaomi', al: 'right', ao: 20 },
       { x: 131806, y: 26.83, label: 'MiMo-V2.6-Flash', provider: 'Xiaomi', al: 'right', ao: 10 },
-      { x: 53184, y: 40.40, label: 'Step 5', provider: 'StepFun', al: 'bottom', ao: 20 }
+      { x: 53184, y: 40.40, label: 'Step 5', provider: 'StepFun', al: 'bottom', ao: 20 },
+      { x: 141086, y: 38.02, label: 'Amazon Ergo', provider: 'Amazon', al: 'right', ao: 8 }
     ],
 
     x: {
