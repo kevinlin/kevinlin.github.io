@@ -372,7 +372,7 @@ td.num, th.num {
       </div>
     </details>
 
-    <p class="note">Source: <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index">Artificial Analysis Intelligence Index</a> v5.0, retrieved 5 December 2026. Scores are not comparable with the v4.3.2 versions of this chart: v5.0 runs nine evaluations, dropping GDPval-AA, SciCode and long-context reasoning, replacing Humanity’s Last Exam and CritPt with HLE-Diamond and CritPt v2 (hard subset), and adding FrontierCode 2.0 and Terminal-Bench-Science 0.1. Most models score lower under v5.0 and spend roughly twice the tokens per task. Output tokens per task counts reasoning plus answer tokens. Connected points are the same model at different reasoning-effort settings. Use the legend to isolate a lab: hover to preview, click to keep it, click again to release. Several can be held at once. Models without a v5.0 score are left off until Artificial Analysis rescores them: all of Claude Sonnet 5 and GPT-5.6 Sol; GPT-6 Sol and Claude Opus 5 below max; Grok 4.6 at low, medium and high; GPT-5.6 Terra (high, xhigh); Claude Fable 5, Claude Opus 4.8, Muse Spark 1.2, Muse Spark 1.3 (xhigh), GLM-5.2, Kimi K3 and Qwen3.8 2.4T A95B. Gemini 3.8 Flash (low) has a v5.0 score and no published token measurement yet; GPT-5.5 Pro has neither.</p>
+    <p class="note">Source: <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index">Artificial Analysis Intelligence Index</a> v5.0, retrieved 5 December 2026. Scores are not comparable with the v4.3.2 versions of this chart: v5.0 runs nine evaluations, dropping GDPval-AA, SciCode and long-context reasoning, replacing Humanity’s Last Exam and CritPt with HLE-Diamond and CritPt v2 (hard subset), and adding FrontierCode 2.0 and Terminal-Bench-Science 0.1. Most models score lower under v5.0 and spend roughly twice the tokens per task. Output tokens per task counts reasoning plus answer tokens. Connected points are the same model at different reasoning-effort settings. Use the legend to isolate a lab: hover to preview, click to keep it, click again to release. Several can be held at once. Models scoring below 29 are left off: Claude Sonnet 5.5 (low), Claude Haiku 5.5 (medium), Gemini 4 Hydrogen (low), GLM-5.3-Flash, GPT-6 Luna (max) and MiMo-V2.6-Flash. Models without a v5.0 score are left off until Artificial Analysis rescores them: all of Claude Sonnet 5 and GPT-5.6 Sol; GPT-6 Sol and Claude Opus 5 below max; Grok 4.6 at low, medium and high; GPT-5.6 Terra (high, xhigh); Claude Fable 5, Claude Opus 4.8, Muse Spark 1.2, Muse Spark 1.3 (xhigh), GLM-5.2, Kimi K3 and Qwen3.8 2.4T A95B. Gemini 3.8 Flash (low) has a v5.0 score and no published token measurement yet; GPT-5.5 Pro has neither.</p>
   </main>
 </div>
 
@@ -821,13 +821,11 @@ document.addEventListener('DOMContentLoaded', function () {
           { x: 97059, y: 50.04, label: 'Claude Fable 5.1 (xhigh)', tableLabel: 'Claude Fable 5.1 (xhigh with fallback)', al: 'top', ao: 20 },
           { x: 117941, y: 49.28, label: 'Claude Fable 5.1 (max)', tableLabel: 'Claude Fable 5.1 (max with fallback)', al: 'bottom', ao: 20 } ] },
       { name: 'Claude Sonnet 5.5', provider: 'Anthropic', points: [
-          { x: 20856, y: 25.60, label: 'Claude Sonnet 5.5 (low)', tableLabel: 'Claude Sonnet 5.5 (low with fallback)', al: 'left', ao: 8 },
           { x: 30746, y: 30.87, label: 'Claude Sonnet 5.5 (medium)', tableLabel: 'Claude Sonnet 5.5 (medium with fallback)', al: 'left', ao: 8 },
           { x: 58421, y: 41.48, label: 'Claude Sonnet 5.5 (high)', tableLabel: 'Claude Sonnet 5.5 (high with fallback)', al: 'bottom', ao: 8 },
           { x: 122205, y: 49.87, label: 'Claude Sonnet 5.5 (xhigh)', tableLabel: 'Claude Sonnet 5.5 (xhigh with fallback)', al: 'right', ao: 20 },
           { x: 285387, y: 54.73, label: 'Claude Sonnet 5.5 (max)', tableLabel: 'Claude Sonnet 5.5 (max with fallback)', al: 'top', ao: 8 } ] },
       { name: 'Claude Haiku 5.5', provider: 'Anthropic', points: [
-          { x: 53335, y: 24.60, label: 'Claude Haiku 5.5 (medium)', al: 'left', ao: 20 },
           { x: 88064, y: 29.98, label: 'Claude Haiku 5.5 (high)', al: 'bottom', ao: 20 },
           { x: 136177, y: 34.59, label: 'Claude Haiku 5.5 (xhigh)', al: 'top', ao: 20 },
           { x: 225966, y: 36.54, label: 'Claude Haiku 5.5 (max)', al: 'right', ao: 8 } ] },
@@ -845,7 +843,6 @@ document.addEventListener('DOMContentLoaded', function () {
           { x: 90188, y: 59.82, label: 'Gemini 4 Neon (high)', al: 'left', ao: 20 },
           { x: 141631, y: 61.55, label: 'Gemini 4 Neon (xhigh)', al: 'top', ao: 20 } ] },
       { name: 'Gemini 4 Hydrogen', provider: 'Google', points: [
-          { x: 14074, y: 26.89, label: 'Gemini 4 Hydrogen (low)', al: 'right', ao: 8 },
           { x: 39353, y: 41.13, label: 'Gemini 4 Hydrogen (medium)', al: 'left', ao: 8 },
           { x: 84978, y: 50.99, label: 'Gemini 4 Hydrogen (high)', al: 'right', ao: 20 },
           { x: 154406, y: 54.07, label: 'Gemini 4 Hydrogen (xhigh)', al: 'top', ao: 20 } ] },
@@ -865,18 +862,15 @@ document.addEventListener('DOMContentLoaded', function () {
       { x: 72239, y: 46.55, label: 'Kimi K3.1 Pro', provider: 'Kimi', al: 'top', ao: 8 },
       { x: 148699, y: 46.70, label: 'MiniMax-M4', provider: 'MiniMax', al: 'right', ao: 8 },
       { x: 118987, y: 31.55, label: 'GLM-5.3 (max)', provider: 'Z AI', al: 'top', ao: 10 },
-      { x: 134205, y: 27.74, label: 'GLM-5.3-Flash', provider: 'Z AI', al: 'bottom', ao: 20 },
       { x: 170866, y: 33.69, label: 'Qwen3.8 Max (0902)', provider: 'Alibaba', al: 'top', ao: 8 },
       { x: 91114, y: 36.62, label: 'Muse Spark 1.3 (max)', provider: 'Meta', al: 'top', ao: 16 },
       { x: 96063, y: 43.73, label: 'Muse Wonder (max)', provider: 'Meta', al: 'left', ao: 12 },
       { x: 88476, y: 49.93, label: 'Muse Wonder Full (max)', provider: 'Meta', al: 'left', ao: 8 },
       { x: 53890, y: 44.10, label: 'GPT-6 Sol (max)', provider: 'OpenAI', al: 'bottom', ao: 20 },
       { x: 66249, y: 32.24, label: 'GPT-5.6 Terra (max)', provider: 'OpenAI', al: 'left', ao: 20 },
-      { x: 75296, y: 27.86, label: 'GPT-6 Luna (max)', provider: 'OpenAI', al: 'bottom', ao: 16 },
       { x: 118068, y: 44.16, label: 'Claude Opus 5 (max)', provider: 'Anthropic', al: 'bottom', ao: 16 },
       { x: 58464, y: 31.03, label: 'Grok 4.6 (xhigh)', provider: 'SpaceXAI', al: 'bottom', ao: 8 },
       { x: 121073, y: 29.94, label: 'MiMo-V2.6-Pro', provider: 'Xiaomi', al: 'right', ao: 20 },
-      { x: 131806, y: 26.83, label: 'MiMo-V2.6-Flash', provider: 'Xiaomi', al: 'right', ao: 10 },
       { x: 53184, y: 40.40, label: 'Step 5', provider: 'StepFun', al: 'bottom', ao: 20 },
       { x: 141086, y: 38.02, label: 'Amazon Ergo', provider: 'Amazon', al: 'right', ao: 8 }
     ],
@@ -896,7 +890,8 @@ document.addEventListener('DOMContentLoaded', function () {
       title: 'Intelligence Index',
       grid: true,
       tickStep: 5,
-      scale: { min: 21, max: 67 },
+      // 26, not 27: a span divisible by tickStep makes Chart.js tick from min and skip every round value.
+      scale: { min: 26, max: 67 },
       // The bounds sit just outside the data; label only the round steps.
       tickFormat: function (v) { return v % 5 === 0 ? v : null; }
     },
