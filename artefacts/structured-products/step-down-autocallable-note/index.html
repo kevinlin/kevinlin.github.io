@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DDFTNWN28H"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-DDFTNWN28H');
+    </script>
+    <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="%230063a3"/><text x="50" y="75" font-size="60" text-anchor="middle" fill="white" font-family="sans-serif" font-weight="bold">K</text></svg>'>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Step-Down Autocallable Note</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Shared look of the structured-products collection: bone paper, square cards, Spectral over IBM Plex.
+   Copied into every page of the set so each file stays self-contained. */
+:root{
+  color-scheme: light;
+  --paper:#EBEDE9;
+  --surface:#FBFBF9;
+  --surface-2:#E2E5E0;
+  --ink:#1A2129;
+  --ink-2:#4C5761;
+  --ink-3:#5A6670;
+  --rule:#CBD0CA;
+  --rule-soft:#DDE1DB;
+  --brass:#7E6120;      /* strike */
+  --breach:#9C3A26;     /* loss */
+  --call:#215B49;       /* knock-out / gain */
+  --path:#1F4E63;       /* the note, selected state */
+  --shade:#9C3A2614;
+  --ring:#1F4E63;
+  --lift: 0 1px 1px rgba(26,33,41,.035), 0 2px 4px rgba(26,33,41,.035), 0 6px 14px rgba(26,33,41,.035);
+  --lift-1: 0 1px 2px rgba(26,33,41,.05);
+  --lift-2: 0 1px 1px rgba(26,33,41,.04), 0 4px 8px rgba(26,33,41,.05), 0 12px 24px rgba(26,33,41,.06);
+  --font-display:"Spectral", Georgia, "Times New Roman", serif;
+  --font-ui:"IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --ease-out: cubic-bezier(.23,1,.32,1);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --paper:#11171C; --surface:#1A2127; --surface-2:#242D35;
+    --ink:#E8EBE8; --ink-2:#B2BCC3; --ink-3:#8E9BA4;
+    --rule:#313B44; --rule-soft:#28313A;
+    --brass:#D8AC4C; --breach:#E8836B; --call:#6ACBA4; --path:#84C9E6;
+    --shade:#E8836B16; --ring:#84C9E6;
+    --lift: 0 1px 1px rgba(0,0,0,.28), 0 2px 6px rgba(0,0,0,.24), 0 8px 20px rgba(0,0,0,.22);
+    --lift-1: 0 1px 2px rgba(0,0,0,.35);
+    --lift-2: 0 1px 1px rgba(0,0,0,.3), 0 4px 10px rgba(0,0,0,.28), 0 14px 28px rgba(0,0,0,.26);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --paper:#11171C; --surface:#1A2127; --surface-2:#242D35;
+  --ink:#E8EBE8; --ink-2:#B2BCC3; --ink-3:#8E9BA4;
+  --rule:#313B44; --rule-soft:#28313A;
+  --brass:#D8AC4C; --breach:#E8836B; --call:#6ACBA4; --path:#84C9E6;
+  --shade:#E8836B16; --ring:#84C9E6;
+  --lift: 0 1px 1px rgba(0,0,0,.28), 0 2px 6px rgba(0,0,0,.24), 0 8px 20px rgba(0,0,0,.22);
+  --lift-1: 0 1px 2px rgba(0,0,0,.35);
+  --lift-2: 0 1px 1px rgba(0,0,0,.3), 0 4px 10px rgba(0,0,0,.28), 0 14px 28px rgba(0,0,0,.26);
+}
+
+/* ---------- base ---------- */
+*{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;scroll-padding-top:16px}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-ui);font-size:16px;line-height:1.6;padding-inline:16px;padding-block:24px 64px}
+h1,h2,h3,h4{text-wrap:balance;margin:0}
+p,li{text-wrap:pretty}
+p{margin:0}
+button{font:inherit;color:inherit}
+a{color:var(--path)}
+:focus-visible{outline:2px solid var(--ring);outline-offset:2px;border-radius:2px}
+.skip{position:absolute;left:16px;top:-48px;background:var(--ink);color:var(--paper);padding:8px 12px;font-size:14px;z-index:10}
+.skip:focus{top:8px}
+.wrap{max-width:1140px;margin-inline:auto;display:flex;flex-direction:column;gap:48px}
+main{display:flex;flex-direction:column;gap:48px;min-width:0}
+.mono-label,.eyebrow{font-family:var(--font-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:500}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.masthead,main > section{animation:rise 360ms var(--ease-out) both}
+main > section:nth-child(1){animation-delay:60ms}
+main > section:nth-child(2){animation-delay:120ms}
+main > section:nth-child(n+3){animation-delay:180ms}
+
+/* ---------- collection nav, the same strip on every page of the set ---------- */
+.family{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;margin-bottom:-24px;font-family:var(--font-mono);font-size:12.5px;letter-spacing:.06em}
+.family a{display:inline-flex;align-items:center;min-height:44px;padding-inline:8px;color:var(--ink-2);text-decoration:none;transition:color 120ms var(--ease-out)}
+.family .home{padding-left:0;text-transform:uppercase;letter-spacing:.12em;color:var(--ink)}
+.family .home::before{content:"←";margin-right:8px;color:var(--ink-3)}
+.family .links{display:flex;flex-wrap:wrap;align-items:center;margin-inline:-8px}
+.family .sep{width:1px;height:16px;background:var(--rule);margin-inline:8px}
+.family a[aria-current]{color:var(--ink);font-weight:500;box-shadow:inset 0 -2px 0 var(--brass)}
+@media (hover:hover){.family a:hover{color:var(--path)}}
+
+/* ---------- masthead ---------- */
+.masthead{display:flex;flex-direction:column;gap:8px;border-bottom:1px solid var(--rule);padding-bottom:20px}
+h1{font-family:var(--font-display);font-weight:600;font-size:clamp(32px,5.2vw,48px);line-height:1.08;letter-spacing:-.01em}
+.standfirst{font-family:var(--font-display);font-size:18px;line-height:1.6;font-style:italic;color:var(--ink-2);max-width:65ch}
+.toc{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:4px}
+.toc a{font-family:var(--font-mono);font-size:12.5px;letter-spacing:.04em;text-decoration:none;display:inline-flex;align-items:center;min-height:36px;box-shadow:inset 0 -1px 0 var(--rule);transition:box-shadow 120ms var(--ease-out)}
+@media (hover:hover){.toc a:hover{box-shadow:inset 0 -2px 0 var(--path)}}
+
+/* ---------- sections ---------- */
+section{display:flex;flex-direction:column;gap:20px;min-width:0}
+.sec-head{display:flex;flex-direction:column;gap:8px}
+h2{font-family:var(--font-display);font-weight:600;font-size:28px;line-height:1.2}
+.lead{color:var(--ink-2);max-width:65ch}
+.prose{display:flex;flex-direction:column;gap:12px;max-width:65ch}
+.card{background:var(--surface);border:1px solid var(--rule);box-shadow:var(--lift)}
+.note{font-size:14px;color:var(--ink-2);max-width:75ch;border-left:2px solid var(--brass);padding-left:12px}
+
+/* cells: outcomes and verdicts share one grid */
+.cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);box-shadow:var(--lift)}
+.cell{background:var(--surface);padding:16px;display:flex;flex-direction:column;gap:4px;border-top:3px solid var(--tone,transparent);min-width:0}
+.cell .k{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.cell .v{font-family:var(--font-display);font-size:24px;line-height:1.15;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.cell .v.sm{font-family:var(--font-ui);font-size:16px;font-weight:600;line-height:1.35;letter-spacing:0}
+.cell .n{font-size:13.5px;color:var(--ink-2);line-height:1.45}
+.v.up{color:var(--call)} .v.down{color:var(--breach)}
+#verdict .cell:first-child{grid-column:1/-1}
+
+/* tables */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:500;text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+td strong{font-weight:600}
+td:first-child{min-width:9ch}
+.up-arrow{color:var(--call);font-weight:600} .down-arrow{color:var(--breach);font-weight:600}
+
+/* ---------- buttons ---------- */
+.btn{min-height:44px;font-size:14px;font-weight:500;padding:8px 14px;border:1px solid var(--ink);background:transparent;cursor:pointer;transition:background-color 130ms var(--ease-out),color 130ms var(--ease-out),border-color 130ms var(--ease-out),transform 120ms var(--ease-out)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+@media (hover:hover){.btn:hover:not(:disabled){background:var(--path);border-color:var(--path);color:var(--surface)}}
+.btn:active:not(:disabled),.seg button:active,.q .opts button:active{transform:scale(.97)}
+.btn:disabled{opacity:.4;cursor:default}
+
+/* ---------- workbench ---------- */
+.deck{display:grid;grid-template-columns:296px minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:880px){.deck{grid-template-columns:1fr}}
+@media (min-width:881px){.termsheet{position:sticky;top:16px}}
+.termsheet{padding:20px;display:flex;flex-direction:column}
+.termsheet h3{margin-top:20px}
+.termsheet h3:first-child{margin-top:0}
+.term{display:flex;flex-direction:column;gap:4px;padding:10px 0;border-bottom:1px solid var(--rule-soft)}
+.term:last-child{border-bottom:none}
+.term-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.term .lbl{font-size:14px;color:var(--ink-2);display:flex;align-items:center;gap:6px}
+.term output{font-family:var(--font-mono);font-size:13px;font-weight:500;font-variant-numeric:tabular-nums}
+.swatch{display:inline-block;width:8px;height:8px;flex:none}
+.sw-strike{background:var(--brass)} .sw-ki{background:var(--breach)} .sw-ko{background:var(--call)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;background:transparent;height:32px;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:3px;background:linear-gradient(to right,var(--path) 0 var(--fill,50%),var(--surface-2) var(--fill,50%) 100%)}
+input[type=range]::-moz-range-track{height:3px;background:linear-gradient(to right,var(--path) 0 var(--fill,50%),var(--surface-2) var(--fill,50%) 100%)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:16px;height:16px;margin-top:-6.5px;border-radius:50%;background:var(--path);border:2px solid var(--surface);box-shadow:var(--lift-1)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;border:2px solid var(--surface);background:var(--path);box-shadow:var(--lift-1)}
+.seg{display:flex;border:1px solid var(--rule);width:100%;background:var(--paper)}
+.seg button{flex:1;min-height:44px;background:transparent;border:none;border-right:1px solid var(--rule);padding:6px 4px;font-family:var(--font-mono);font-size:12.5px;color:var(--ink-2);cursor:pointer;transition:background-color 120ms var(--ease-out),color 120ms var(--ease-out),transform 120ms var(--ease-out)}
+.seg button:last-child{border-right:none}
+@media (hover:hover){.seg button:hover{background:var(--surface-2);color:var(--ink)}}
+.seg button[aria-pressed=true]{background:var(--path);color:var(--surface)}
+
+.bench{display:flex;flex-direction:column;gap:20px;min-width:0}
+.scenarios{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.scenarios .msg{font-size:14px;color:var(--breach);flex-basis:100%;min-height:1.6em}
+figure{margin:0;padding:16px 16px 12px}
+figcaption{font-family:var(--font-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--rule-soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+figcaption b{font-weight:500;color:var(--ink-2)}
+svg{display:block;width:100%;height:auto;max-width:100%}
+.plot{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+.plot svg{touch-action:pan-y}
+svg text{font-family:var(--font-mono);font-size:11.5px;fill:var(--ink-3)}
+svg text.lvl{font-weight:500}
+@media (max-width:640px){.plot svg{min-width:600px} svg text{font-size:15px}}
+
+/* ---------- quiz ---------- */
+.quiz{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.q{padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.q p.ask{font-weight:500}
+.q .opts{display:flex;flex-direction:column;gap:8px}
+.q .opts button{text-align:left;min-height:44px;padding:8px 12px;background:var(--paper);border:1px solid var(--rule);cursor:pointer;font-size:14.5px;transition:border-color 120ms var(--ease-out),transform 120ms var(--ease-out)}
+@media (hover:hover){.q .opts button:hover{border-color:var(--path)}}
+.q .opts button.right{border-color:var(--call);color:var(--call);font-weight:600}
+.q .opts button.right::after{content:" ✓"}
+.q .opts button.wrong{border-color:var(--breach);color:var(--breach)}
+.q .opts button.wrong::after{content:" ✗"}
+.q .why{font-size:14.5px;color:var(--ink-2)}
+
+.sources{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:14.5px;color:var(--ink-2);max-width:80ch}
+.disclaimer{font-size:13px;line-height:1.6;color:var(--ink-3);max-width:80ch;border-top:1px solid var(--rule);padding-top:20px}
+.next{display:flex;flex-wrap:wrap;gap:8px}
+.next a.btn{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+tr.called td{background:color-mix(in srgb,var(--call) 10%,transparent)}
+tr.gone td{color:var(--ink-3)}
+</style>
+</head>
+<body>
+<a class="skip" href="#sim">Skip to the simulator</a>
+<div class="wrap">
+  <nav class="family" aria-label="Structured products collection">
+    <a class="home" href="../">Structured products</a>
+    <span class="links"><a href="../equity-linked-note/">ELN</a><a href="../equity-linked-note/#koeln">KOELN</a><a href="../fixed-coupon-note/">FCN</a><a href="../step-down-autocallable-note/" aria-current="page">SAN</a><a href="../digital-note/">Digital</a><a href="../bonus-enhanced-note/">BEN</a><a href="../booster-note/">Booster</a><span class="sep" aria-hidden="true"></span><a href="../equity-linked-investment/">ELI</a><a href="../barrier-reverse-convertible/">BRC</a><span class="sep" aria-hidden="true"></span><a href="../equity-accumulator/">AQ/DQ</a></span>
+  </nav>
+
+  <header class="masthead">
+    <div class="eyebrow">Structured products · yield enhancement · SAN</div>
+    <h1>Step-Down Autocallable Note</h1>
+    <p class="standfirst">A fixed coupon note whose knock-out level falls a little every month. The lower the bar, the more likely the note is called early at par. The investor trades some coupon for that, and the downside at maturity is the same as an FCN's.</p>
+    <nav class="toc" aria-label="On this page">
+      <a href="#what">What it is</a>
+      <a href="#sim">Simulator</a>
+      <a href="#scenarios">DBS's four scenarios</a>
+      <a href="#why">Why step down</a>
+      <a href="#words">Terms</a>
+      <a href="#check">Check yourself</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </header>
+
+<main>
+  <section id="what">
+    <div class="sec-head"><h2>An FCN with a falling knock-out</h2></div>
+    <div class="prose">
+      <p>The investor pays 100% and receives a coupon every month while the note is alive. On each monthly call date, if every share in the basket closes at or above its call level, the note ends and pays back par. That is the same test as "the worst share is at or above the call level".</p>
+      <p>On an ordinary <a href="../fixed-coupon-note/">FCN</a> the call level stays put. On a step-down note it starts at, say, 100% and drops by a set amount on each call date: 100%, 98%, 96% and so on. A basket that drifts sideways or slightly down can still be called, which DBS presents as the point of the product: it "could work well even in slightly bearish markets".</p>
+      <p>If the note is never called, the knock-in barrier decides. DBS's SANs typically watch the knock-in every day. If the worst share closed below it on any day, and ends below the strike at maturity, the investor receives that share at the strike price. Otherwise par is repaid.</p>
+    </div>
+    <div class="card scroll">
+      <table>
+        <thead><tr><th>DBS's example</th><th>Value</th></tr></thead>
+        <tbody>
+          <tr><td>Underlying</td><td>A basket of Company A and Company B. The worst performer counts.</td></tr>
+          <tr><td>Tenor</td><td>12 months</td></tr>
+          <tr><td>Strike level</td><td>95% of initial</td></tr>
+          <tr><td>Call (knock-out) level</td><td>100%, stepping down 2% each month, observed monthly</td></tr>
+          <tr><td>Knock-in level</td><td>70%, observed daily (American)</td></tr>
+          <tr><td>Agreed conditional yield</td><td>12% a year, 1% a month</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="sim">
+    <div class="sec-head">
+      <h2>Simulator</h2>
+      <p class="lead">The line is the worst share of the basket, day by day, for 12 months of 21 trading days. The green staircase is the call level on each call date. The four buttons rebuild DBS's scenarios; the last draws a random path.</p>
+    </div>
+    <div class="deck">
+      <aside class="card termsheet" id="rail" aria-label="Terms"></aside>
+      <div class="bench">
+        <div class="scenarios" id="presets">
+          <button type="button" class="btn" data-p="drift">1 · Called, no knock-in</button>
+          <button type="button" class="btn" data-p="dip">2 · Knocked in, then called</button>
+          <button type="button" class="btn" data-p="slide">3 · Never called, no knock-in</button>
+          <button type="button" class="btn" data-p="crash">4 · Knocked in, ends below strike</button>
+          <button type="button" class="btn" data-p="random">Random path</button>
+        </div>
+        <figure class="card">
+          <figcaption><span>Worst share, % of initial</span><b id="legend"></b></figcaption>
+          <div class="plot">
+            <svg id="chart" viewBox="0 0 780 360" role="img" aria-labelledby="chartTitle"><title id="chartTitle">Daily path of the worst share against the stepping call level, the strike and the knock-in barrier</title></svg>
+          </div>
+        </figure>
+        <div class="cells" id="verdict" aria-live="polite"></div>
+        <div class="card scroll">
+          <table id="months">
+            <thead><tr><th>Month</th><th class="num">Call level</th><th class="num">Worst share</th><th>Called?</th><th class="num">Coupon</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenarios">
+    <div class="sec-head">
+      <h2>DBS's four scenarios</h2>
+      <p class="lead">From DBS's SAN page. "Least performing equity" is DBS's term for the worst performer.</p>
+    </div>
+    <div class="card scroll">
+      <table>
+        <thead><tr><th>Scenario</th><th>Knock-out?</th><th>Knock-in?</th><th>Least performing equity</th><th>Redemption</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Yes</td><td>No</td><td>Above call level</td><td>Principal plus pro-rated coupon, early</td></tr>
+          <tr><td>2</td><td>Yes</td><td>Yes</td><td>Above call level</td><td>Principal plus pro-rated coupon, early. A knock-in does not matter once the note is called.</td></tr>
+          <tr><td>3</td><td>No</td><td>No</td><td>Below call level</td><td>Principal plus coupons at maturity</td></tr>
+          <tr><td>4</td><td>No</td><td>Yes</td><td>Below strike</td><td>Principal converted into the least performing share at the strike</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Scenario 3 holds even if the worst share ends well below the strike, as long as it never closed below the knock-in barrier. The barrier is what switches the put on.</p>
+    <p class="note">A side effect of stepping down. On DBS's terms the call level falls under the 95% strike from month 4 and reaches 78% on the last date. If the last date is also a call date, as in the simulator, a knocked-in basket that ends anywhere from 78% to 95% is called at par instead of converted into shares. The term sheet says whether the final valuation date is a call date.</p>
+  </section>
+
+  <section id="why">
+    <div class="sec-head">
+      <h2>Why step the knock-out down</h2>
+      <p class="lead">The step-down is a trade between the coupon and the expected life of the note.</p>
+    </div>
+    <div class="prose">
+      <p>Every call date that triggers ends the investor's sold put early, when it is out of the money. A lower call level makes that more likely, so the investor holds the put for less time on average and is paid less for it. The coupon is lower than on an FCN with a flat call level and otherwise equal terms. Risk.net's analysis of the feature puts it the same way: step-downs reduce the yield and raise the chance of early redemption.</p>
+      <p>What the step-down does not change is the bad case. If the basket falls hard, no call level is reached, and the note runs to maturity with the full downside. An early call is also a mixed blessing: the coupons stop, and the investor has to reinvest at whatever rates and prices are on offer that month.</p>
+    </div>
+    <div class="card scroll">
+      <table>
+        <thead><tr><th></th><th>FCN, flat call level</th><th>Step-down note</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Call level over time</strong></td><td>Constant, often 100% to 105%</td><td>Starts near 100% and falls on a schedule</td></tr>
+          <tr><td><strong>Basket ends flat or a little down</strong></td><td>Usually not called. Runs to maturity, par back.</td><td>Likely called partway through, par back sooner</td></tr>
+          <tr><td><strong>Coupon for the same strike and knock-in</strong></td><td>Higher</td><td>Lower</td></tr>
+          <tr><td><strong>Expected life</strong></td><td>Longer</td><td>Shorter</td></tr>
+          <tr><td><strong>Basket falls through the knock-in</strong></td><td colspan="2">The same: shares at the strike unless the worst share recovers above the strike by maturity</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="words">
+    <div class="sec-head">
+      <h2>Terms</h2>
+    </div>
+    <div class="card scroll">
+      <table>
+        <thead><tr><th>Term</th><th>Also called</th><th>Meaning</th></tr></thead>
+        <tbody>
+          <tr><td>Call level</td><td>Knock-out level, autocall level, KO price</td><td>The level the worst share must close at or above on a call date for early redemption.</td></tr>
+          <tr><td>Step-down</td><td>Step size, decrement</td><td>How much the call level falls on each call date. DBS's example: 2% a month.</td></tr>
+          <tr><td>Call determination day</td><td>Knock-out observation date</td><td>A monthly date on which the call level is checked.</td></tr>
+          <tr><td>Knock-in level</td><td>KI barrier, airbag</td><td>Below it, on any day, the investor's capital becomes exposed at maturity.</td></tr>
+          <tr><td>Strike level</td><td>Conversion level, exercise level</td><td>The price at which shares are delivered if the note ends knocked in and below the strike.</td></tr>
+          <tr><td>Conditional yield</td><td>Coupon</td><td>DBS's word for the coupon. Paid for each month the note is alive, pro rata on an early call.</td></tr>
+          <tr><td>Least performing equity</td><td>Worst performer, LPE</td><td>The basket share with the lowest price relative to its initial price.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="check">
+    <div class="sec-head">
+      <h2>Check yourself</h2>
+      <p class="lead">Six cases on DBS's example: 12 months, call level 100% stepping down 2% a month, knock-in 70% daily, strike 95%, 1% coupon a month, notional 1,000,000.</p>
+    </div>
+    <div class="quiz" id="quiz"></div>
+  </section>
+
+  <section id="sources">
+    <div class="sec-head"><h2>Sources</h2></div>
+    <ul class="sources">
+      <li><a href="https://www.dbs.com.sg/treasures/investments/product-suite/structured-investments/step-down-autocallable-notes">DBS Treasures Singapore, Step-down Autocallable Notes (SANs)</a>. The illustrative two-share example, the observation conventions and the four-scenario table.</li>
+      <li><a href="https://www.dbs.com.hk/iwov-resources/pdf/investments/1.%20Product%20Booklet%20-%20Derivatives%20and%20Structured%20Products%20en.pdf">DBS Bank (Hong Kong), Derivatives and Structured Products Booklet</a>. The definitions of knock-out, knock-in and step-up or step-down features.</li>
+      <li><a href="https://www.dbs.com.hk/treasures/investments/structured-investments/structured-products">DBS Hong Kong, Structured Products</a>. Lists SANs among the structured notes offered, for professional investors only.</li>
+      <li><a href="https://risk.net/node/2455403">Risk.net</a> on step-down features lowering the yield and raising the chance of early redemption. Paywalled; only the summary was read.</li>
+    </ul>
+  </section>
+</main>
+
+  <nav class="next" aria-label="Read next">
+    <a class="btn" href="../digital-note/">Next: Digital Note</a>
+    <a class="btn" href="../fixed-coupon-note/">Compare: Fixed Coupon Note</a>
+    <a class="btn" href="../">Back to the overview</a>
+  </nav>
+
+  <p class="disclaimer">For learning only. DBS's example is illustrative and its page notes that payoffs vary with how the note is structured. The simulator uses one path for the worst share instead of two shares, 21 trading days a month, closing prices only, and leaves out fees, dividends, issuer credit risk and settlement lags. Not an offer or a recommendation.</p>
+</div>
+
+<script type="module" id="core">
+// ============ pure core, imported by test/step-down-autocallable-note.test.mjs ============
+export const DAYS = 21;   // shortcut: 21 trading days a month, no calendar; enough to show the mechanism
+// t = { tenor, ko, step, ki, strike, cpn }: levels in % of initial, cpn in % per month.
+export const callLevel = (t, k) => t.ko - t.step * (k - 1);
+
+// Daily path from monthly anchors, straight lines in between. anchors[0] is the trade date.
+export const fromAnchors = anchors => {
+  const p = [anchors[0]];
+  for (let k = 1; k < anchors.length; k++) for (let d = 1; d <= DAYS; d++) p.push(anchors[k - 1] + (anchors[k] - anchors[k - 1]) * d / DAYS);
+  return p;
+};
+export const PRESETS = {
+  drift: [100, 97, 95, 94.5, 93, 92.5, 92, 92, 91, 91, 90, 90, 90],
+  dip:   [100, 85, 68, 75, 82, 88, 92, 93, 94, 95, 95, 96, 96],
+  slide: [100, 96, 92, 88, 85, 82, 80, 79, 78, 77, 76, 75, 74],
+  crash: [100, 92, 85, 78, 72, 66, 63, 65, 68, 66, 64, 62, 60]
+};
+
+// Monthly call test (at or above), daily knock-in test (strictly below) up to the day the note ends.
+export function evaluate(t, path){
+  let koMonth = 0;
+  for (let k = 1; k <= t.tenor; k++) if (path[k * DAYS] >= callLevel(t, k)){ koMonth = k; break; }
+  const end = (koMonth || t.tenor) * DAYS;
+  let kiDay = 0;
+  for (let d = 1; d <= end; d++) if (path[d] < t.ki){ kiDay = d; break; }
+  const months = koMonth || t.tenor, coupons = months * t.cpn, final = path[end];
+  let outcome, principal = 100;
+  if (koMonth) outcome = "ko";
+  else if (!kiDay) outcome = "par";
+  else if (final >= t.strike) outcome = "recovered";
+  else { outcome = "delivery"; principal = 100 * final / t.strike; }
+  return { koMonth, kiDay, months, coupons, principal, final, end, outcome, total: coupons + principal - 100 };
+}
+
+function mulberry32(a){ return function(){ a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+export function randomPath(seed, tenor, vol = 0.35){
+  const r = mulberry32(seed >>> 0), dt = 1 / 252, p = [100];
+  for (let d = 1; d <= tenor * DAYS; d++){
+    const z = Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r());
+    p.push(p[d - 1] * Math.exp(-0.5 * vol * vol * dt + vol * Math.sqrt(dt) * z));
+  }
+  return p;
+}
+
+// ---------- content ----------
+const QUIZ = [
+  { ask: "On the month-5 call date the worst share closes at 92.5%. What is the call level, and what happens?",
+    opts: ["100%, nothing happens", "92%, the note is called", "90%, the note is called"], right: 1,
+    why: "100% − 4 × 2% = 92% in month 5. 92.5% is at or above it, so the note pays par plus that month's coupon. Five coupons in all." },
+  { ask: "The same path on an FCN with a flat 100% call level. Is it called in month 5?",
+    opts: ["Yes", "No"], right: 1,
+    why: "92.5% is below 100%. Without the step-down the note keeps running, and the investor keeps the put." },
+  { ask: "The worst share closes at 68% in month 2, then recovers to 92% by month 6. What happens in month 6?",
+    opts: ["Called at par, the knock-in no longer matters", "Shares delivered because of the knock-in", "Nothing, a knocked-in note cannot be called"], right: 0,
+    why: "Month 6's call level is 90%. DBS's scenario 2: once called, the note repays principal and coupons whatever happened before." },
+  { ask: "Never called, never below 70%, and the worst share ends at 74%, below the 95% strike.",
+    opts: ["Par plus 12 coupons", "Shares worth 74 ÷ 95 of notional", "Par with no coupons"], right: 0,
+    why: "DBS's scenario 3. Without a knock-in the sold put is never switched on, whatever the final level." },
+  { ask: "Knocked in, never called, and the worst share ends at 60%.",
+    opts: ["Loss of 40%", "Shares worth about 632,000, plus 120,000 of coupons", "Par plus coupons"], right: 1,
+    why: "1,000,000 ÷ 95% of the initial price, valued at 60%: 1,000,000 × 60 ÷ 95 ≈ 631,600. The 12 coupons were paid along the way. Net loss about 24.8%." },
+  { ask: "Compared with an FCN on the same basket, strike and knock-in, the step-down note's coupon is usually…",
+    opts: ["Higher", "Lower", "The same"], right: 1,
+    why: "The lower call levels make an early call more likely, so the investor holds the sold put for less time and is paid less for it." }
+];
+
+// ============ DOM from here down ============
+if (typeof document !== "undefined"){
+  const $ = id => document.getElementById(id);
+  const NOTIONAL = 1000000;
+  const money = x => Math.round(x).toLocaleString("en-US");
+  const signed = x => (x >= 0 ? "+" : "−") + Math.abs(x).toFixed(1) + "%";
+
+  // ---------- quiz ----------
+  $("quiz").innerHTML = QUIZ.map((q, i) =>
+    `<div class="card q"><p class="ask">${i + 1}. ${q.ask}</p><div class="opts">${q.opts.map((o, j) =>
+      `<button type="button" data-q="${i}" data-o="${j}">${o}</button>`).join("")}</div><p class="why" hidden></p></div>`).join("");
+  $("quiz").addEventListener("click", e => {
+    const b = e.target.closest("button[data-q]"); if (!b) return;
+    const q = QUIZ[+b.dataset.q], card = b.closest(".q");
+    card.querySelectorAll("button").forEach((x, j) => { x.className = j === q.right ? "right" : x === b ? "wrong" : ""; });
+    const why = card.querySelector(".why");
+    why.textContent = (+b.dataset.o === q.right ? "Correct. " : "Not this one. ") + q.why;
+    why.hidden = false;
+  });
+
+  // ---------- terms rail ----------
+  const DBS = { tenor: 12, ko: 100, step: 2, ki: 70, strike: 95, cpn: 1 };
+  const T = { ...DBS };
+  let path = fromAnchors(PRESETS.drift), seed = 7;
+  const TERMS = [
+    "Terms",
+    ["cpn", "Coupon per month", 0.25, 2, 0.05],
+    ["ko", "First call level", 90, 110, 1, "sw-ko"],
+    ["step", "Step-down per month", 0, 5, 0.5, "sw-ko"],
+    ["strike", "Strike", 70, 100, 1, "sw-strike"],
+    ["ki", "Knock-in, daily", 50, 90, 1, "sw-ki"]
+  ];
+  $("rail").innerHTML = TERMS.map(c => {
+    if (typeof c === "string") return `<h3 class="mono-label">${c}</h3>`;
+    const [key, label, a, max, step, sw] = c;
+    return `<div class="term" data-row="${key}"><div class="term-head"><span class="lbl">${sw ? `<span class="swatch ${sw}"></span>` : ""}<label for="${key}">${label}</label></span><output id="${key}Out" for="${key}"></output></div>
+           <input type="range" id="${key}" min="${a}" max="${max}" step="${step}"></div>`;
+  }).join("") + `<button type="button" class="btn" id="reset" style="margin-top:12px">Back to DBS's terms</button>`;
+  const sliders = TERMS.filter(c => Array.isArray(c));
+
+  function syncControls(){
+    if (T.ki > T.strike) T.ki = T.strike;
+    for (const [key, , min, max] of sliders){
+      $(key).value = T[key];
+      $(key).style.setProperty("--fill", (100 * (T[key] - min) / (max - min)).toFixed(1) + "%");
+      $(key + "Out").textContent = T[key] + "%" + (key === "cpn" ? ` · ${(T.cpn * 12).toFixed(1)}% a year` : "");
+    }
+  }
+  $("rail").addEventListener("input", e => { if (e.target.type === "range"){ T[e.target.id] = +e.target.value; run(); } });
+  $("reset").addEventListener("click", () => { Object.assign(T, DBS); run(); });
+  $("presets").addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    path = b.dataset.p === "random" ? randomPath(++seed, T.tenor) : fromAnchors(PRESETS[b.dataset.p]);
+    if (b.dataset.p !== "random") Object.assign(T, DBS);
+    run();
+  });
+
+  // ---------- chart ----------
+  const NS = "http://www.w3.org/2000/svg";
+  const el = (tag, attrs = {}, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+  const narrow = () => window.matchMedia("(max-width: 640px)").matches;
+  const chart = $("chart");
+
+  function drawChart(r){
+    while (chart.lastChild.nodeName !== "title") chart.removeChild(chart.lastChild);
+    const nar = narrow(), W = 780, H = 360, x0 = nar ? 52 : 44, x1 = W - (nar ? 136 : 110), y0 = H - 40, y1 = 24;
+    const n = T.tenor * DAYS, lo = Math.min(40, Math.floor(Math.min(...path) / 10) * 10), hi = Math.max(120, Math.ceil(Math.max(...path) / 10) * 10);
+    const X = d => x0 + d / n * (x1 - x0), Y = v => y0 + (v - lo) / (hi - lo) * (y1 - y0);
+    const add = (tag, attrs, text) => chart.appendChild(el(tag, attrs, text));
+
+    for (let g = lo; g <= hi; g += 10){
+      add("line", { x1: x0, x2: x1, y1: Y(g), y2: Y(g), stroke: "var(--rule)", "stroke-width": 1 });
+      if (g % 20 === 0) add("text", { x: x0 - 8, y: Y(g) + 4, "text-anchor": "end" }, g + "%");
+    }
+    for (let k = 0; k <= T.tenor; k += 3) add("text", { x: X(k * DAYS), y: y0 + 18, "text-anchor": "middle" }, k === 0 ? "trade" : "m" + k);
+
+    const hline = (v, color, label) => {
+      add("line", { x1: x0, x2: x1, y1: Y(v), y2: Y(v), stroke: color, "stroke-width": 1, "stroke-dasharray": "3 3" });
+      add("text", { x: x1 + 6, y: Y(v) + 4, fill: color, "class": "lvl" }, label);
+    };
+    hline(T.strike, "var(--brass)", "strike " + T.strike + "%");
+    hline(T.ki, "var(--breach)", "knock-in " + T.ki + "%");
+
+    // the call level as a staircase: level k applies on call date k
+    const stairs = [];
+    for (let k = 1; k <= T.tenor; k++){ const v = callLevel(T, k); stairs.push(`${X((k - 1) * DAYS).toFixed(1)},${Y(v).toFixed(1)}`, `${X(k * DAYS).toFixed(1)},${Y(v).toFixed(1)}`); }
+    add("polyline", { points: stairs.join(" "), fill: "none", stroke: "var(--call)", "stroke-width": 1.5 });
+    add("text", { x: x1 + 6, y: Y(callLevel(T, T.tenor)) + 4, fill: "var(--call)", "class": "lvl" }, "call");
+
+    const alive = path.slice(0, r.end + 1), after = path.slice(r.end);
+    add("polyline", { points: alive.map((v, d) => X(d).toFixed(1) + "," + Y(v).toFixed(1)).join(" "), fill: "none", stroke: "var(--path)", "stroke-width": 2, "stroke-linejoin": "round" });
+    if (after.length > 1) add("polyline", { points: after.map((v, d) => X(d + r.end).toFixed(1) + "," + Y(v).toFixed(1)).join(" "), fill: "none", stroke: "var(--ink-3)", "stroke-width": 1, "stroke-dasharray": "2 3" });
+    for (let k = 1; k <= T.tenor; k++){
+      const d = k * DAYS; if (d > r.end) break;
+      add("circle", { cx: X(d), cy: Y(path[d]), r: k === r.koMonth ? 6 : 3, fill: k === r.koMonth ? "var(--call)" : "var(--surface)", stroke: k === r.koMonth ? "var(--surface)" : "var(--path)", "stroke-width": 1.5 });
+    }
+    if (r.kiDay) add("circle", { cx: X(r.kiDay), cy: Y(path[r.kiDay]), r: 5, fill: "var(--breach)", stroke: "var(--surface)", "stroke-width": 1.5 });
+    $("legend").textContent = "green staircase: call level · red dot: knock-in · green dot: called";
+  }
+
+  function drawVerdict(r){
+    const cell = (k, v, n, cls = "", tone = "") => `<div class="cell"${tone ? ` style="--tone:${tone}"` : ""}><span class="k">${k}</span><span class="v ${cls}">${v}</span><span class="n">${n}</span></div>`;
+    const head = {
+      ko: ["Called in month " + r.koMonth, "var(--call)", `The worst share closed at ${path[r.end].toFixed(1)}%, at or above that month's call level of ${callLevel(T, r.koMonth)}%. Par is repaid.`],
+      par: ["Par at maturity", "var(--path)", "Never called and never knocked in. Par is repaid whatever the final level."],
+      recovered: ["Par at maturity", "var(--brass)", `Knocked in on day ${r.kiDay}, but the worst share ended at ${r.final.toFixed(1)}%, at or above the strike.`],
+      delivery: ["Shares at the strike", "var(--breach)", `Knocked in on day ${r.kiDay} and ended at ${r.final.toFixed(1)}%, below the ${T.strike}% strike. The worst share is delivered at the strike.`]
+    }[r.outcome];
+    const flat = evaluate({ ...T, step: 0 }, path);
+    $("verdict").innerHTML =
+      cell("Outcome", head[0], head[2], "sm", head[1]) +
+      cell("Coupons", money(NOTIONAL * r.coupons / 100), `${r.months} month${r.months > 1 ? "s" : ""} × ${T.cpn}%`) +
+      cell("Principal returned", money(NOTIONAL * r.principal / 100), r.outcome === "delivery" ? `In shares, valued at ${r.final.toFixed(1)} ÷ ${T.strike}` : "In cash") +
+      cell("Profit or loss", signed(r.total), money(NOTIONAL * r.total / 100), r.total >= 0 ? "up" : "down") +
+      cell("Same path, no step-down", flat.koMonth ? "Called in month " + flat.koMonth : "Not called", `With the call level flat at ${T.ko}%: ${signed(flat.total)} over ${flat.months} months.`, "sm");
+
+    $("months").querySelector("tbody").innerHTML = Array.from({ length: T.tenor }, (_, i) => {
+      const k = i + 1, d = k * DAYS, gone = r.koMonth && k > r.koMonth;
+      return `<tr class="${k === r.koMonth ? "called" : gone ? "gone" : ""}"><td>${k}</td><td class="num">${callLevel(T, k).toFixed(1)}%</td><td class="num">${gone ? "" : path[d].toFixed(1) + "%"}</td><td>${k === r.koMonth ? "Yes, par repaid" : gone ? "Ended" : "No"}</td><td class="num">${gone ? "" : T.cpn + "%"}</td></tr>`;
+    }).join("");
+  }
+
+  function run(){ syncControls(); const r = evaluate(T, path); drawChart(r); drawVerdict(r); }
+  let wasNarrow = narrow();
+  window.addEventListener("resize", () => { if (narrow() !== wasNarrow){ wasNarrow = narrow(); run(); } });
+  run();
+}
+</script>
+</body>
+</html>

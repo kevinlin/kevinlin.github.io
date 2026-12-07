@@ -238,19 +238,19 @@ svg text.lvl{font-weight:500}
 <div class="wrap">
   <nav class="family" aria-label="Structured products collection">
     <a class="home" href="./" aria-current="page">Structured products</a>
-    <span class="links"><a href="equity-linked-note/">ELN</a><a href="equity-linked-note/#koeln">KOELN</a><a href="fixed-coupon-note/">FCN</a><a href="bonus-enhanced-note/">BEN</a><span class="sep" aria-hidden="true"></span><a href="equity-linked-investment/">ELI</a><a href="barrier-reverse-convertible/">BRC</a></span>
+    <span class="links"><a href="equity-linked-note/">ELN</a><a href="equity-linked-note/#koeln">KOELN</a><a href="fixed-coupon-note/">FCN</a><a href="step-down-autocallable-note/">SAN</a><a href="digital-note/">Digital</a><a href="bonus-enhanced-note/">BEN</a><a href="booster-note/">Booster</a><span class="sep" aria-hidden="true"></span><a href="equity-linked-investment/">ELI</a><a href="barrier-reverse-convertible/">BRC</a><span class="sep" aria-hidden="true"></span><a href="equity-accumulator/">AQ/DQ</a></span>
   </nav>
 
   <header class="masthead">
     <div class="eyebrow">Structured products · overview</div>
     <h1>Structured Products</h1>
-    <p class="standfirst">Six pages on equity-linked notes that banks sell to private and retail clients, mostly in Asia. In each one the investor sells an option on a share and is paid for it as a discount, a coupon or a bonus. The FX products and tokenized gold have <a href="fx-basics/">their own section</a>.</p>
+    <p class="standfirst">Ten pages on the equity-linked products that banks such as DBS sell to private and wealth clients, mostly in Asia. In the notes the investor sells an option on a share and is paid for it as a discount, a coupon, a bonus or a larger share of the rise. The accumulator does the same on a daily schedule, on margin. The FX products and tokenized gold have <a href="fx-basics/">their own section</a>.</p>
     <nav class="toc" aria-label="On this page">
       <a href="#families">At a glance</a>
       <a href="#products">Equity-linked notes</a>
       <a href="#compare">The notes side by side</a>
       <a href="#words">One idea, many names</a>
-      <a href="#more">Related pages</a>
+      <a href="#more">Related pages and accumulators</a>
     </nav>
   </header>
 
@@ -264,11 +264,12 @@ svg text.lvl{font-weight:500}
       <table>
         <thead><tr><th>Family</th><th>Pages</th><th>What the investor holds</th><th>Where the return comes from</th><th>Worst case</th></tr></thead>
         <tbody>
-          <tr><td><strong><a href="#products">Equity-linked notes</a></strong></td><td><a href="equity-linked-note/">ELN</a>, <a href="equity-linked-note/#koeln">KOELN</a>, <a href="fixed-coupon-note/">FCN</a>, <a href="bonus-enhanced-note/">BEN</a>, <a href="equity-linked-investment/">ELI</a>, <a href="barrier-reverse-convertible/">BRC</a></td><td>A note from an issuer, paid for in full</td><td>A put option sold on a share, paid as a discount, a coupon or a bonus</td><td>Owning a fallen share bought at the strike price</td></tr>
+          <tr><td><strong><a href="#products">Equity-linked notes</a></strong></td><td><a href="equity-linked-note/">ELN</a>, <a href="equity-linked-note/#koeln">KOELN</a>, <a href="fixed-coupon-note/">FCN</a>, <a href="step-down-autocallable-note/">SAN</a>, <a href="digital-note/">Digital</a>, <a href="bonus-enhanced-note/">BEN</a>, <a href="booster-note/">Booster</a>, <a href="equity-linked-investment/">ELI</a>, <a href="barrier-reverse-convertible/">BRC</a></td><td>A note from an issuer, paid for in full</td><td>A put option sold on a share, paid as a discount, a coupon, a bonus or geared participation</td><td>Owning a fallen share bought at the strike price</td></tr>
+          <tr><td><strong><a href="#more">Leveraged share contracts</a></strong></td><td><a href="equity-accumulator/">AQ/DQ</a></td><td>A contract to buy or sell shares every day, on margin</td><td>Twice as many options sold as bought, paid as a forward price better than the market</td><td>Buying the maximum number of shares at the forward price while the share falls</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">The investor depends on one institution, the note issuer. None of these products is a protected deposit.</p>
+    <p class="note">The investor depends on one institution, the note issuer or the bank on the other side of the contract. None of these products is a protected deposit.</p>
   </section>
 
   <section id="products">
@@ -315,7 +316,27 @@ svg text.lvl{font-weight:500}
       </article>
 
       <article class="card product">
-        <div class="step"><span>Step 4</span><span>Participation</span></div>
+        <div class="step"><span>Step 4</span><span>Yield enhancement</span></div>
+        <svg class="glyph" viewBox="0 0 240 96" role="img" aria-label="Payoff shape: as the FCN, with the knock-out level moving lower each month"><line class="zero" x1="8" x2="232" y1="56" y2="56"/><line class="lvl-ki" x1="72" x2="72" y1="8" y2="88"/><line class="lvl-strike" x1="112" x2="112" y1="8" y2="88"/><line class="lvl-ko" x1="184" x2="184" y1="8" y2="88" opacity=".35"/><line class="lvl-ko" x1="164" x2="164" y1="8" y2="88" opacity=".6"/><line class="lvl-ko" x1="144" x2="144" y1="8" y2="88"/><polyline class="pay" points="16,88 72,60"/><line class="jump" x1="72" x2="72" y1="60" y2="36"/><polyline class="pay" points="72,36 144,36"/><circle cx="144" cy="36" r="4.5" fill="var(--call)"/></svg>
+        <div class="abbr">SAN</div>
+        <h3><a href="step-down-autocallable-note/">Step-Down Autocallable Note</a></h3>
+        <p>An FCN whose knock-out level falls each month, for example from 100% by 2% a month. A flat or slowly falling basket can still be called at par.</p>
+        <p class="adds"><b>Adds to the FCN</b>A falling call level. Early redemption becomes likelier and the coupon is lower for it.</p>
+        <span class="go" aria-hidden="true">Open the page →</span>
+      </article>
+
+      <article class="card product">
+        <div class="step"><span>Step 5</span><span>Yield enhancement</span></div>
+        <svg class="glyph" viewBox="0 0 240 96" role="img" aria-label="Payoff shape: a loss below the strike, then a jump up to a flat coupon"><line class="zero" x1="8" x2="232" y1="56" y2="56"/><line class="lvl-strike" x1="112" x2="112" y1="8" y2="88"/><polyline class="pay" points="16,88 112,58"/><line class="jump" x1="112" x2="112" y1="58" y2="28"/><polyline class="pay" points="112,28 224,28"/></svg>
+        <div class="abbr">Digital</div>
+        <h3><a href="digital-note/">Digital Note and Digital Coupon Note</a></h3>
+        <p>Pays one large coupon at maturity if the share is at or above its initial price, and the share with no coupon if it is a cent below. The monthly version tests every coupon date.</p>
+        <p class="adds"><b>Swaps in</b>One all-or-nothing coupon in place of the FCN's monthly coupon, with the strike at the initial price.</p>
+        <span class="go" aria-hidden="true">Open the page →</span>
+      </article>
+
+      <article class="card product">
+        <div class="step"><span>Step 6</span><span>Participation</span></div>
         <svg class="glyph" viewBox="0 0 240 96" role="img" aria-label="Payoff shape: a loss below the strike, a jump up to the bonus at the strike, then rising with the share"><line class="zero" x1="8" x2="232" y1="56" y2="56"/><line class="lvl-strike" x1="96" x2="96" y1="8" y2="88"/><polyline class="pay" points="16,88 96,56"/><line class="jump" x1="96" x2="96" y1="56" y2="36"/><polyline class="pay" points="96,36 176,36 224,10"/></svg>
         <div class="abbr">BEN</div>
         <h3><a href="bonus-enhanced-note/">Bonus Enhanced Note</a></h3>
@@ -323,6 +344,17 @@ svg text.lvl{font-weight:500}
         <p class="adds"><b>Swaps in</b>One large payment on the last day and an uncapped upside, in place of the FCN's monthly coupon and knock-out.</p>
         <span class="go" aria-hidden="true">Open the page →</span>
       </article>
+
+      <article class="card product">
+        <div class="step"><span>Step 7</span><span>Participation</span></div>
+        <svg class="glyph" viewBox="0 0 240 96" role="img" aria-label="Payoff shape: a loss below the initial price, then a gain rising faster than the share"><line class="zero" x1="8" x2="232" y1="56" y2="56"/><line class="lvl-strike" x1="112" x2="112" y1="8" y2="88"/><polyline class="pay" points="16,88 112,56 196,8"/></svg>
+        <div class="abbr">Booster</div>
+        <h3><a href="booster-note/">Booster: Leveraged Participation Note</a></h3>
+        <p>Pays 150% or 200% of the share's rise at maturity. Below the initial price the investor takes the fall one for one, in shares.</p>
+        <p class="adds"><b>Swaps in</b>A multiple of the rise in place of a coupon or a bonus. No income, and the strike sits at the initial price unless an airbag is added.</p>
+        <span class="go" aria-hidden="true">Open the page →</span>
+      </article>
+
 
     </div>
   </section>
@@ -335,23 +367,23 @@ svg text.lvl{font-weight:500}
     </div>
     <div class="card scroll">
       <table>
-        <thead><tr><th></th><th>ELN</th><th>KOELN</th><th>FCN</th><th>BEN</th></tr></thead>
+        <thead><tr><th></th><th>ELN</th><th>KOELN</th><th>FCN</th><th>SAN</th><th>Digital</th><th>BEN</th><th>Booster</th></tr></thead>
         <tbody>
-          <tr><td><strong>Investor pays</strong></td><td>A discounted price, for example 97%</td><td>A discounted price, a little higher than the ELN's</td><td>100%</td><td>100%</td></tr>
-          <tr><td><strong>Income</strong></td><td>The discount</td><td>The discount</td><td>A fixed coupon each period</td><td>None during the life. A bonus at maturity.</td></tr>
-          <tr><td><strong>Best case</strong></td><td>100% at maturity</td><td>100% within days</td><td>100% plus every coupon</td><td>100% plus the rise of the worst share, with no cap</td></tr>
-          <tr><td><strong>Gain when shares rally</strong></td><td>Capped at the discount</td><td>Capped at the discount</td><td>Capped at the coupons paid before the knock-out</td><td>Uncapped</td></tr>
-          <tr><td><strong>When it goes wrong</strong></td><td>Final close below the strike</td><td>No knock-out, and final close below the strike</td><td>No knock-out, a knock-in, and final close below the strike</td><td>Final close below the strike</td></tr>
-          <tr><td><strong>What the investor then gets</strong></td><td colspan="2">The share, bought at the strike price</td><td>The worst share at the strike price. The coupons are kept.</td><td>The worst share at the strike price. No bonus.</td></tr>
-          <tr><td><strong>Can end early</strong></td><td>No</td><td>Yes</td><td>Yes</td><td>No</td></tr>
-          <tr><td><strong>Days that count</strong></td><td>The last day</td><td>Every observation day</td><td>Every observation day</td><td>The last day</td></tr>
-          <tr><td><strong>Usual underlying</strong></td><td>One share</td><td>One share, or the worst of a basket</td><td>The worst of two or three shares</td><td>One share, or the worst of a basket</td></tr>
-          <tr><td><strong>Usual tenor</strong></td><td>Two weeks to 12 months</td><td>Short. About a month in the UBS and BOCI examples.</td><td>3 to 12 months</td><td>From one month</td></tr>
-          <tr><td><strong>The investor's view</strong></td><td>Flat or slightly up</td><td>Flat, with a rally possible</td><td>Flat or slightly up, and wants income</td><td>Flat to strongly up, and can wait for the payment</td></tr>
+          <tr><td><strong>Investor pays</strong></td><td>A discounted price, for example 97%</td><td>A discounted price, a little higher than the ELN's</td><td>100%</td><td>100%</td><td>100%</td><td>100%</td><td>100%</td></tr>
+          <tr><td><strong>Income</strong></td><td>The discount</td><td>The discount</td><td>A fixed coupon each period</td><td>A fixed coupon each month while alive</td><td>One coupon at maturity, or none</td><td>None during the life. A bonus at maturity.</td><td>None</td></tr>
+          <tr><td><strong>Best case</strong></td><td>100% at maturity</td><td>100% within days</td><td>100% plus every coupon</td><td>100% plus coupons, often called early</td><td>100% plus the coupon</td><td>100% plus the rise of the worst share, with no cap</td><td>100% plus the participation rate times the rise</td></tr>
+          <tr><td><strong>Gain when shares rally</strong></td><td>Capped at the discount</td><td>Capped at the discount</td><td>Capped at the coupons paid before the knock-out</td><td>Capped at the coupons paid before the call</td><td>Capped at the coupon. The performance version is uncapped.</td><td>Uncapped</td><td>Geared, 150% to 200% of the rise. Some notes have a cap.</td></tr>
+          <tr><td><strong>When it goes wrong</strong></td><td>Final close below the strike</td><td>No knock-out, and final close below the strike</td><td>No knock-out, a knock-in, and final close below the strike</td><td>No call, a knock-in, and final close below the strike</td><td>Final close below the strike, by any amount</td><td>Final close below the strike</td><td>Final close below the initial price, or below the airbag</td></tr>
+          <tr><td><strong>What the investor then gets</strong></td><td colspan="2">The share, bought at the strike price</td><td>The worst share at the strike price. The coupons are kept.</td><td>The worst share at the strike price. The coupons are kept.</td><td>The share at the strike price. No coupon.</td><td>The worst share at the strike price. No bonus.</td><td>The share at the initial price, or at the airbag level</td></tr>
+          <tr><td><strong>Can end early</strong></td><td>No</td><td>Yes</td><td>Yes</td><td>Yes, and likelier each month</td><td>No</td><td>No</td><td>No</td></tr>
+          <tr><td><strong>Days that count</strong></td><td>The last day</td><td>Every observation day</td><td>Every observation day</td><td>Every call date, and every day for the knock-in</td><td>The last day</td><td>The last day</td><td>The last day</td></tr>
+          <tr><td><strong>Usual underlying</strong></td><td>One share</td><td>One share, or the worst of a basket</td><td>The worst of two or three shares</td><td>The worst of two shares in DBS's example</td><td>One share in DBS's example</td><td>One share, or the worst of a basket</td><td>One share, or the worst of a basket</td></tr>
+          <tr><td><strong>Usual tenor</strong></td><td>Two weeks to 12 months</td><td>Short. About a month in the UBS and BOCI examples.</td><td>3 to 12 months</td><td>12 months in DBS's example</td><td>6 months in DBS's example</td><td>From one month</td><td>12 months in DBS's example</td></tr>
+          <tr><td><strong>The investor's view</strong></td><td>Flat or slightly up</td><td>Flat, with a rally possible</td><td>Flat or slightly up, and wants income</td><td>Flat or slightly down</td><td>Flat or slightly up</td><td>Flat to strongly up, and can wait for the payment</td><td>Strongly up</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">All four carry the same two risks that no level removes. The issuer can fail, and the investor is then an unsecured creditor. And selling the note before maturity can return far less than was paid.</p>
+    <p class="note">All seven carry the same two risks that no level removes. The issuer can fail, and the investor is then an unsecured creditor. And selling the note before maturity can return far less than was paid.</p>
   </section>
 
   <section id="words">
@@ -371,6 +403,9 @@ svg text.lvl{font-weight:500}
           <tr><td><strong>Knock-in barrier</strong></td><td>KI level, airbag level, downside barrier</td><td>A level below the strike. The investor's capital is exposed only after it is breached.</td></tr>
           <tr><td><strong>Worst performer</strong></td><td>Laggard, worst-performing stock</td><td>The basket share with the lowest price relative to its initial price.</td></tr>
           <tr><td><strong>Coupon</strong></td><td>Distribution, bonus coupon</td><td>Income on top of par. Paid every period on an FCN, once at maturity on a BEN.</td></tr>
+          <tr><td><strong>Participation rate</strong></td><td>Gearing, upside participation</td><td>The multiple of the share's rise paid at maturity by a booster. 150% and 200% in DBS's examples.</td></tr>
+          <tr><td><strong>Step-down</strong></td><td>Stepping call level, decrement</td><td>How much the knock-out level falls on each call date.</td></tr>
+          <tr><td><strong>Digital coupon</strong></td><td>Recovery coupon, binary coupon, conditional coupon</td><td>A fixed amount paid in full if the share is at or above a level, and not at all if it is below.</td></tr>
           <tr><td><strong>Final valuation date</strong></td><td>Observation date, final fixing date</td><td>The day whose closing price decides the settlement.</td></tr>
         </tbody>
       </table>
@@ -380,7 +415,7 @@ svg text.lvl{font-weight:500}
   <section id="more">
     <div class="sec-head">
       <h2>Related pages</h2>
-      <p class="lead">Two more pages cover the equity-linked mechanism under other rule books.</p>
+      <p class="lead">Two pages cover the same notes under other rule books. The third is the accumulator, which is a contract on margin and not a note.</p>
     </div>
     <div class="products minor">
       <article class="card product">
@@ -397,11 +432,18 @@ svg text.lvl{font-weight:500}
         <p>The European name for an FCN on one share. A simulator for the strike, the knock-in barrier and the knock-out trigger, with the odds of each outcome.</p>
         <span class="go" aria-hidden="true">Open the page →</span>
       </article>
+      <article class="card product">
+        <div class="step"><span>Leveraged</span><span>On margin</span></div>
+        <div class="abbr">AQ/DQ</div>
+        <h3><a href="equity-accumulator/">Equity Accumulators and Decumulators</a></h3>
+        <p>Buy shares every day at a forward price below the market, double on days the share is below it, until the share reaches the knock-out. The decumulator sells held shares the same way.</p>
+        <span class="go" aria-hidden="true">Open the page →</span>
+      </article>
     </div>
   </section>
 </main>
 
-  <p class="disclaimer">For learning only. These pages describe common market practice as read from issuer and regulator explainers in October 2026. Terms differ by issuer, and the term sheet of the actual note is the reference. Not an offer or a recommendation.</p>
+  <p class="disclaimer">For learning only. These pages describe common market practice as read from issuer and regulator explainers and DBS product booklets in October and December 2026. Terms differ by issuer, and the term sheet of the actual note is the reference. Not an offer or a recommendation.</p>
 </div>
 </body>
 </html>

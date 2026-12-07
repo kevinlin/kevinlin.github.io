@@ -1194,11 +1194,15 @@
         "href=\"index.html\"": "href=\"../\"",
         "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
         "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
         "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
         "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
-        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/"
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
       },
-      "date": "2026-10-31"
+      "date": "2026-12-07"
     },
     {
       "id": "secondary-schools-schools",
@@ -1311,11 +1315,15 @@
         "href=\"index.html\"": "href=\"../\"",
         "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
         "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
         "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
         "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
-        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/"
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
       },
-      "date": "2026-10-31"
+      "date": "2026-12-07"
     },
     {
       "id": "structured-products-equity-linked-investment",
@@ -1328,11 +1336,15 @@
         "href=\"index.html\"": "href=\"../\"",
         "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
         "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
         "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
         "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
-        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/"
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
       },
-      "date": "2026-10-31"
+      "date": "2026-12-07"
     },
     {
       "id": "structured-products-bonus-enhanced-note",
@@ -1345,11 +1357,15 @@
         "href=\"index.html\"": "href=\"../\"",
         "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
         "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
         "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
         "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
-        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/"
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
       },
-      "date": "2026-10-31"
+      "date": "2026-12-07"
     },
     {
       "id": "structured-products-equity-linked-note",
@@ -1362,11 +1378,15 @@
         "href=\"index.html\"": "href=\"../\"",
         "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
         "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
         "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
         "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
-        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/"
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
       },
-      "date": "2026-10-31"
+      "date": "2026-12-07"
     },
     {
       "id": "structured-products-index",
@@ -1379,12 +1399,16 @@
         "href=\"index.html\"": "href=\"./\"",
         "href=\"equity-linked-note.html": "href=\"equity-linked-note/",
         "href=\"fixed-coupon-note.html": "href=\"fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"digital-note/",
         "href=\"bonus-enhanced-note.html": "href=\"bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"booster-note/",
         "href=\"equity-linked-investment.html": "href=\"equity-linked-investment/",
         "href=\"barrier-reverse-convertible.html": "href=\"barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"equity-accumulator/",
         "href=\"../fx/fx-basics.html": "href=\"fx-basics/"
       },
-      "date": "2026-10-31"
+      "date": "2026-12-07"
     },
     {
       "id": "structured-products-currency-linked-investment",
@@ -1589,6 +1613,91 @@
       "replacements": {},
       "description": "The six modules again as a blueprint lab manual, with verification as the one band in fluorescent pink.",
       "date": "2026-11-22"
+    },
+    {
+      "id": "structured-products-booster-note",
+      "source": "structured-products/booster-note.html",
+      "destination": "structured-products/booster-note/index.html",
+      "title": "Booster: leveraged participation note",
+      "collection": "structured-products",
+      "order": 27,
+      "replacements": {
+        "href=\"index.html\"": "href=\"../\"",
+        "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
+        "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
+        "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
+        "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "id": "structured-products-digital-note",
+      "source": "structured-products/digital-note.html",
+      "destination": "structured-products/digital-note/index.html",
+      "title": "Digital note and digital coupon note",
+      "collection": "structured-products",
+      "order": 23,
+      "replacements": {
+        "href=\"index.html\"": "href=\"../\"",
+        "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
+        "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
+        "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
+        "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "id": "structured-products-equity-accumulator",
+      "source": "structured-products/equity-accumulator.html",
+      "destination": "structured-products/equity-accumulator/index.html",
+      "title": "Equity accumulators and decumulators",
+      "collection": "structured-products",
+      "order": 35,
+      "replacements": {
+        "href=\"index.html\"": "href=\"../\"",
+        "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
+        "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
+        "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
+        "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/",
+        "href=\"../fx/fx-accumulator.html": "href=\"../fx-accumulator/"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "id": "structured-products-step-down-autocallable-note",
+      "source": "structured-products/step-down-autocallable-note.html",
+      "destination": "structured-products/step-down-autocallable-note/index.html",
+      "title": "Step-down autocallable note",
+      "collection": "structured-products",
+      "order": 22,
+      "replacements": {
+        "href=\"index.html\"": "href=\"../\"",
+        "href=\"equity-linked-note.html": "href=\"../equity-linked-note/",
+        "href=\"fixed-coupon-note.html": "href=\"../fixed-coupon-note/",
+        "href=\"step-down-autocallable-note.html": "href=\"../step-down-autocallable-note/",
+        "href=\"digital-note.html": "href=\"../digital-note/",
+        "href=\"bonus-enhanced-note.html": "href=\"../bonus-enhanced-note/",
+        "href=\"booster-note.html": "href=\"../booster-note/",
+        "href=\"equity-linked-investment.html": "href=\"../equity-linked-investment/",
+        "href=\"barrier-reverse-convertible.html": "href=\"../barrier-reverse-convertible/",
+        "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
+      },
+      "date": "2026-12-07"
     }
   ]
 }
