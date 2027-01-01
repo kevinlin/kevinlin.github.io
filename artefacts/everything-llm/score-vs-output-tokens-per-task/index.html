@@ -386,25 +386,28 @@ td.num, th.num {
 (function (global) {
   'use strict';
 
-  // Provider colours taken from Artificial Analysis' own legend. The dark values
-  // lift the same hue until it clears 3:1 against the dark ground.
+  // Key order is the legend order: five lead labs first, the rest alphabetical.
+  // Colours start from Artificial Analysis' own legend; Anthropic and DeepSeek use their
+  // brand hex instead. The dark values keep or lift the hue to clear 3:1 on the dark ground.
+  // SpaceXAI, Kimi and Z AI brand in plain black, which would be lost next to OpenAI, so
+  // they stay on AA's hues. Google stays green: its blue would be one blue too many.
   var PROVIDER_COLORS = {
+    Anthropic: { light: '#d97757', dark: '#d97757' },
     OpenAI:    { light: '#1f1f1f', dark: '#e9e8e5' },
-    Google:    { light: '#34a853', dark: '#5cc97a' },
-    Anthropic: { light: '#cc785c', dark: '#e59a80' },
-    DeepSeek:  { light: '#2243e6', dark: '#7d8dff' },
     SpaceXAI:  { light: '#736cd3', dark: '#a49ee8' },
-    Upstage:   { light: '#7c59f5', dark: '#a78bff' },
-    MiniMax:   { light: '#eb3568', dark: '#f56d92' },
-    Kimi:      { light: '#047afe', dark: '#4da6ff' },
-    'Z AI':    { light: '#1c7ff8', dark: '#6fb2ff' },
+    Google:    { light: '#34a853', dark: '#5cc97a' },
+    DeepSeek:  { light: '#4d6bfe', dark: '#4d6bfe' },
     Alibaba:   { light: '#ff7018', dark: '#ff9550' },
+    // AA's Amazon orange (#ff9900), darkened slightly for white.
+    Amazon:    { light: '#d98200', dark: '#ff9900' },
+    Kimi:      { light: '#047afe', dark: '#4da6ff' },
     Meta:      { light: '#0064e0', dark: '#5aa9ff' },
-    Xiaomi:    { light: '#ff6900', dark: '#ff9a4d' },
+    MiniMax:   { light: '#eb3568', dark: '#f56d92' },
     // AA's StepFun cyan (#00f5e7) washes out on white, so the light value is darkened.
     StepFun:   { light: '#00968c', dark: '#00f5e7' },
-    // AA's Amazon orange (#ff9900), darkened slightly for white.
-    Amazon:    { light: '#d98200', dark: '#ff9900' }
+    Upstage:   { light: '#7c59f5', dark: '#a78bff' },
+    Xiaomi:    { light: '#ff6900', dark: '#ff9a4d' },
+    'Z AI':    { light: '#1c7ff8', dark: '#6fb2ff' }
   };
 
   var FONT_UI = '-apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", sans-serif';
