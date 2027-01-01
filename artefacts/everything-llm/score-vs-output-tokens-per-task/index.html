@@ -403,7 +403,7 @@ td.num, th.num {
       </div>
     </details>
 
-    <p class="note">Source: <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index">Artificial Analysis Intelligence Index</a> v5.1.1, retrieved 1 January 2027. v5.1.1 moves Terminal-Bench 4.1 and Terminal-Bench-Science 0.1 to mini-swe-agent 3.1.0 with context compaction, and FrontierPhysics grading now includes runs that reach the 20-hour limit during a tool call. Of the 72 model settings scored at the last update, 33 went up, by at most 1.9 points, and none went down. Scores are not comparable with v5.0 or earlier: v5.1 replaced CritPt v2 (hard subset) with FrontierPhysics, moved AutomationBench-AA to v1.5 and GDP.pdf to v1.1. At that switch, rescored models landed 1.2 to 5.3 points lower than under v5.0 (median 3.7) and spent a median 18% more output tokens per task. Output tokens per task counts reasoning plus answer tokens. Connected points are the same model at different reasoning-effort settings. GPT-6.3 Astra (persistent) is a separate mode, so it stands alone. DeepSeek V4.1 Flash 1017 is deprecated; the API now serves 1214. Use the legend to isolate a lab: hover to preview, click to keep it, click again to release. Several can be held at once. “Open weights only” removes every model whose weights are not published, going by Artificial Analysis’s own classification. Models scoring below 25 are left off: Claude Sonnet 5.5 (low), Claude Haiku 5.5 (medium), Gemini 4 Hydrogen (low) and GPT-6 Luna (max). GPT-6.1 Terra (low), at 25.02, is left off too. Models without a current score are left off until Artificial Analysis rescores them: all of GPT-6.2 Astra (now deprecated), GPT-6 Astra, GPT-6.1 Sol, GPT-6 Sol, GPT-5.6 Terra, Claude Fable 5.1, Claude Opus 5, Claude Sonnet 5, Gemini 4 Argon, Gemini 3.8 Flash, Grok 4.6, Muse Ember and Muse Spark 1.3; GLM-5.4 (high), MiniMax-M4 (medium, high, xhigh), Kimi K3.1 Pro (high), DeepSeek V4.1 Flash 1017 (high, non-reasoning), GPT-5.5 Pro, Claude Fable 5, Claude Opus 4.8, GLM-5.3, GLM-5.2, Qwen3.8 Max, Qwen3.8 2.4T A95B, Kimi K3 and MiMo-V2.6-Flash.</p>
+    <p class="note">Source: <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index">Artificial Analysis Intelligence Index</a> v5.1.1, retrieved 2 January 2027. v5.1.1 moves Terminal-Bench 4.1 and Terminal-Bench-Science 0.1 to mini-swe-agent 3.1.0 with context compaction, and FrontierPhysics grading now includes runs that reach the 20-hour limit during a tool call. Scores are not comparable with v5.0 or earlier: v5.1 replaced CritPt v2 (hard subset) with FrontierPhysics, moved AutomationBench-AA to v1.5 and GDP.pdf to v1.1. At that switch, rescored models landed 1.2 to 5.3 points lower than under v5.0 (median 3.7) and spent a median 18% more output tokens per task. GPT-6.3 Astra (persistent) is a separate mode, so it stands alone. DeepSeek V4.1 Flash 1017 is deprecated; the API now serves 1214. Output tokens per task counts reasoning plus answer tokens. Connected points are the same model at different reasoning-effort settings. Use the legend to isolate a lab: hover to preview, click to keep it, click again to release. “Open weights only” removes every model whose weights are not published, going by Artificial Analysis’s own classification. Scoring below 25 and left off: Claude Haiku 5.5 (medium), Claude Sonnet 5.5 (low), Gemini 4 Hydrogen (low), GPT-6 Luna. Also left off: GPT-6.1 Terra (low). Left off because they have no current score: Claude Fable 5, Claude Fable 5.1, Claude Opus 4.8, Claude Opus 5, Claude Sonnet 5, DeepSeek V4.1 Flash 1017 (high), DeepSeek V4.1 Flash 1017 (Non-reasoning), Gemini 3.8 Flash, Gemini 4 Argon, GLM-5.3, GLM-5.4 (high), GPT-5.5 Pro, GPT-5.6 Terra, GPT-6.1 Sol, GPT-6.2 Astra, GPT-6 Astra, GPT-6 Sol, Grok 4.6, Kimi K3, Kimi K3.1 Pro (high), MiMo-V2.6-Flash, MiniMax-M4 (high), MiniMax-M4 (medium), MiniMax-M4 (xhigh), Muse Ember, Muse Spark 1.3, Qwen3.8 2.4T A95B, Qwen3.8 Max (0902).</p>
   </main>
 </div>
 
@@ -832,107 +832,112 @@ document.addEventListener('DOMContentLoaded', function () {
     tableId: 'table',
 
     families: [
-      { name: 'GPT-6.3 Astra', provider: 'OpenAI', points: [
-          { x: 3923, y: 38.63, label: 'GPT-6.3 Astra (low)', al: 'right', ao: 8 },
-          { x: 9845, y: 53.68, label: 'GPT-6.3 Astra (medium)', al: 'bottom', ao: 8 },
-          { x: 17061, y: 57.64, label: 'GPT-6.3 Astra (high)', al: 'left', ao: 8 },
-          { x: 23932, y: 58.93, label: 'GPT-6.3 Astra (xhigh)', al: 'top', ao: 8 },
-          { x: 52586, y: 61.46, label: 'GPT-6.3 Astra (max)', al: 'left', ao: 8 } ] },
-      { name: 'GPT-6.2 Sol', provider: 'OpenAI', points: [
-          { x: 8092, y: 35.91, label: 'GPT-6.2 Sol (low)', al: 'top', ao: 8 },
-          { x: 16811, y: 47.89, label: 'GPT-6.2 Sol (medium)', al: 'bottom', ao: 8 },
-          { x: 23859, y: 51.06, label: 'GPT-6.2 Sol (high)', al: 'left', ao: 8 },
-          { x: 27876, y: 51.79, label: 'GPT-6.2 Sol (xhigh)', al: 'top', ao: 8 },
-          { x: 45378, y: 53.81, label: 'GPT-6.2 Sol (max)', al: 'top', ao: 12 } ] },
-      { name: 'GPT-6.1 Terra', provider: 'OpenAI', points: [
-          { x: 13722, y: 33.70, label: 'GPT-6.1 Terra (medium)', al: 'top', ao: 8 },
-          { x: 20477, y: 37.93, label: 'GPT-6.1 Terra (high)', al: 'left', ao: 8 },
-          { x: 30217, y: 41.07, label: 'GPT-6.1 Terra (xhigh)', al: 'right', ao: 8 },
-          { x: 66321, y: 47.06, label: 'GPT-6.1 Terra (max)', al: 'left', ao: 8 } ] },
       { name: 'Claude Opus 5.6', provider: 'Anthropic', points: [
-          { x: 30932, y: 58.71, label: 'Opus 5.6 (low)', tableLabel: 'Claude Opus 5.6 (low with fallback)', al: 'left', ao: 10 },
-          { x: 34427, y: 58.91, label: 'Opus 5.6 (medium)', tableLabel: 'Claude Opus 5.6 (medium with fallback)', al: 'right', ao: 8 },
-          { x: 44804, y: 61.20, label: 'Opus 5.6 (high)', tableLabel: 'Claude Opus 5.6 (high with fallback)', al: 'top', ao: 10 },
-          { x: 68214, y: 62.06, label: 'Opus 5.6 (xhigh)', tableLabel: 'Claude Opus 5.6 (xhigh with fallback)', al: 'top', ao: 20 },
-          { x: 199718, y: 65.23, label: 'Opus 5.6 (max)', tableLabel: 'Claude Opus 5.6 (max with fallback)', al: 'bottom', ao: 8 } ] },
-      { name: 'Claude Sonnet 5.6', provider: 'Anthropic', points: [
-          { x: 24620, y: 45.92, label: 'Sonnet 5.6 (low)', tableLabel: 'Claude Sonnet 5.6 (low with fallback)', al: 'bottom', ao: 8 },
-          { x: 32059, y: 49.07, label: 'Sonnet 5.6 (medium)', tableLabel: 'Claude Sonnet 5.6 (medium with fallback)', al: 'left', ao: 16 },
-          { x: 56733, y: 54.25, label: 'Sonnet 5.6 (high)', tableLabel: 'Claude Sonnet 5.6 (high with fallback)', al: 'right', ao: 8 },
-          { x: 100345, y: 57.40, label: 'Sonnet 5.6 (xhigh)', tableLabel: 'Claude Sonnet 5.6 (xhigh with fallback)', al: 'top', ao: 20 },
-          { x: 223188, y: 59.31, label: 'Sonnet 5.6 (max)', tableLabel: 'Claude Sonnet 5.6 (max with fallback)', al: 'right', ao: 8 } ] },
-      { name: 'Claude Opus 5.5', provider: 'Anthropic', points: [
-          { x: 23592, y: 31.77, label: 'Opus 5.5 (low)', tableLabel: 'Claude Opus 5.5 (low with fallback)', al: 'right', ao: 8 },
-          { x: 53333, y: 44.71, label: 'Opus 5.5 (medium)', tableLabel: 'Claude Opus 5.5 (medium with fallback)', al: 'left', ao: 8 },
-          { x: 72909, y: 47.64, label: 'Opus 5.5 (high)', tableLabel: 'Claude Opus 5.5 (high with fallback)', al: 'top', ao: 20 },
-          { x: 124859, y: 53.57, label: 'Opus 5.5 (xhigh)', tableLabel: 'Claude Opus 5.5 (xhigh with fallback)', al: 'top', ao: 10 },
-          { x: 201839, y: 55.13, label: 'Opus 5.5 (max)', tableLabel: 'Claude Opus 5.5 (max with fallback)', al: 'right', ao: 8 } ] },
+          { x: 30932, y: 58.71, label: 'Opus 5.6 (low)', tableLabel: 'Claude Opus 5.6 (low with fallback)', slug: 'claude-opus-5-6-low', al: 'left', ao: 8 },
+          { x: 34427, y: 58.91, label: 'Opus 5.6 (medium)', tableLabel: 'Claude Opus 5.6 (medium with fallback)', slug: 'claude-opus-5-6-medium', al: 'right', ao: 8 },
+          { x: 44804, y: 61.20, label: 'Opus 5.6 (high)', tableLabel: 'Claude Opus 5.6 (high with fallback)', slug: 'claude-opus-5-6-high', al: 'top', ao: 10 },
+          { x: 68214, y: 62.06, label: 'Opus 5.6 (xhigh)', tableLabel: 'Claude Opus 5.6 (xhigh with fallback)', slug: 'claude-opus-5-6-xhigh', al: 'top', ao: 20 },
+          { x: 199718, y: 65.23, label: 'Opus 5.6 (max)', tableLabel: 'Claude Opus 5.6 (max with fallback)', slug: 'claude-opus-5-6', al: 'bottom', ao: 8 } ] },
       { name: 'Claude Fable 5.2', provider: 'Anthropic', points: [
-          { x: 45778, y: 50.64, label: 'Fable 5.2 (low)', tableLabel: 'Claude Fable 5.2 (low with fallback)', al: 'bottom', ao: 20 },
-          { x: 54738, y: 53.64, label: 'Fable 5.2 (medium)', tableLabel: 'Claude Fable 5.2 (medium with fallback)', al: 'bottom', ao: 8 },
-          { x: 121622, y: 58.05, label: 'Fable 5.2 (high)', tableLabel: 'Claude Fable 5.2 (high with fallback)', al: 'bottom', ao: 8 },
-          { x: 198303, y: 59.04, label: 'Fable 5.2 (xhigh)', tableLabel: 'Claude Fable 5.2 (xhigh with fallback)', al: 'bottom', ao: 8 },
-          { x: 333702, y: 61.89, label: 'Fable 5.2 (max)', tableLabel: 'Claude Fable 5.2 (max with fallback)', al: 'right', ao: 8 } ] },
-      { name: 'Claude Sonnet 5.5', provider: 'Anthropic', points: [
-          { x: 38874, y: 27.87, label: 'Sonnet 5.5 (medium)', tableLabel: 'Claude Sonnet 5.5 (medium with fallback)', al: 'left', ao: 8 },
-          { x: 73076, y: 37.67, label: 'Sonnet 5.5 (high)', tableLabel: 'Claude Sonnet 5.5 (high with fallback)', al: 'top', ao: 20 },
-          { x: 151507, y: 46.40, label: 'Sonnet 5.5 (xhigh)', tableLabel: 'Claude Sonnet 5.5 (xhigh with fallback)', al: 'right', ao: 8 },
-          { x: 349046, y: 52.20, label: 'Sonnet 5.5 (max)', tableLabel: 'Claude Sonnet 5.5 (max with fallback)', al: 'right', ao: 8 } ] },
-      { name: 'Claude Haiku 5.5', provider: 'Anthropic', points: [
-          { x: 109428, y: 26.26, label: 'Haiku 5.5 (high)', tableLabel: 'Claude Haiku 5.5 (high)', al: 'left', ao: 8 },
-          { x: 164089, y: 31.21, label: 'Haiku 5.5 (xhigh)', tableLabel: 'Claude Haiku 5.5 (xhigh)', al: 'right', ao: 8 },
-          { x: 281270, y: 34.15, label: 'Haiku 5.5 (max)', tableLabel: 'Claude Haiku 5.5 (max)', al: 'left', ao: 8 } ] },
-      { name: 'Grok 4.7', provider: 'SpaceXAI', points: [
-          { x: 51012, y: 27.88, label: 'Grok 4.7 (low)', al: 'top', ao: 8 },
-          { x: 108161, y: 33.69, label: 'Grok 4.7 (high)', al: 'right', ao: 8 },
-          { x: 126348, y: 34.39, label: 'Grok 4.7 (xhigh)', al: 'bottom', ao: 16 } ] },
+          { x: 45778, y: 50.64, label: 'Fable 5.2 (low)', tableLabel: 'Claude Fable 5.2 (low with fallback)', slug: 'claude-fable-5-2-low', al: 'bottom', ao: 20 },
+          { x: 54738, y: 53.64, label: 'Fable 5.2 (medium)', tableLabel: 'Claude Fable 5.2 (medium with fallback)', slug: 'claude-fable-5-2-medium', al: 'bottom', ao: 8 },
+          { x: 121622, y: 58.05, label: 'Fable 5.2 (high)', tableLabel: 'Claude Fable 5.2 (high with fallback)', slug: 'claude-fable-5-2-high', al: 'top', ao: 8 },
+          { x: 198303, y: 59.04, label: 'Fable 5.2 (xhigh)', tableLabel: 'Claude Fable 5.2 (xhigh with fallback)', slug: 'claude-fable-5-2-xhigh', al: 'bottom', ao: 12 },
+          { x: 333702, y: 61.89, label: 'Fable 5.2 (max)', tableLabel: 'Claude Fable 5.2 (max with fallback)', slug: 'claude-fable-5-2', al: 'top', ao: 12 } ] },
+      { name: 'GPT-6.3 Astra', provider: 'OpenAI', points: [
+          { x: 3923, y: 38.63, label: 'GPT-6.3 Astra (low)', slug: 'gpt-6-3-astra-low', al: 'right', ao: 16 },
+          { x: 9845, y: 53.68, label: 'GPT-6.3 Astra (medium)', slug: 'gpt-6-3-astra-medium', al: 'left', ao: 16 },
+          { x: 17061, y: 57.64, label: 'GPT-6.3 Astra (high)', slug: 'gpt-6-3-astra-high', al: 'left', ao: 8 },
+          { x: 23932, y: 58.93, label: 'GPT-6.3 Astra (xhigh)', slug: 'gpt-6-3-astra-xhigh', al: 'top', ao: 10 },
+          { x: 52586, y: 61.46, label: 'GPT-6.3 Astra (max)', slug: 'gpt-6-3-astra', al: 'left', ao: 8 } ] },
       { name: 'Grok 5', provider: 'SpaceXAI', points: [
-          { x: 12522, y: 47.72, label: 'Grok 5 (low)', al: 'top', ao: 8 },
-          { x: 31205, y: 56.77, label: 'Grok 5 (medium)', al: 'left', ao: 8 },
-          { x: 43135, y: 59.78, label: 'Grok 5 (high)', al: 'bottom', ao: 20 },
-          { x: 73563, y: 59.64, label: 'Grok 5 (max)', al: 'bottom', ao: 12 } ] },
-      { name: 'Gemini 4 Carbon', provider: 'Google', points: [
-          { x: 92276, y: 50.29, label: 'Gemini 4 Carbon (low)', al: 'bottom', ao: 20 },
-          { x: 114571, y: 53.47, label: 'Gemini 4 Carbon (medium)', al: 'bottom', ao: 12 },
-          { x: 133658, y: 55.32, label: 'Gemini 4 Carbon (high)', al: 'bottom', ao: 16 } ] },
+          { x: 12522, y: 47.72, label: 'Grok 5 (low)', slug: 'grok-5-low', al: 'left', ao: 8 },
+          { x: 31205, y: 56.77, label: 'Grok 5 (medium)', slug: 'grok-5-medium', al: 'left', ao: 8 },
+          { x: 43135, y: 59.78, label: 'Grok 5 (high)', slug: 'grok-5-high', al: 'bottom', ao: 20 },
+          { x: 73563, y: 59.64, label: 'Grok 5 (max)', slug: 'grok-5', al: 'bottom', ao: 8 } ] },
       { name: 'Gemini 4 Neon', provider: 'Google', points: [
-          { x: 25615, y: 38.80, label: 'Gemini 4 Neon (low)', al: 'right', ao: 8 },
-          { x: 57031, y: 50.51, label: 'Gemini 4 Neon (medium)', al: 'left', ao: 8 },
-          { x: 102481, y: 56.83, label: 'Gemini 4 Neon (high)', al: 'left', ao: 12 },
-          { x: 158003, y: 59.39, label: 'Gemini 4 Neon (xhigh)', al: 'top', ao: 12 } ] },
+          { x: 25615, y: 38.80, label: 'Gemini 4 Neon (low)', slug: 'gemini-4-neon-low', al: 'right', ao: 20 },
+          { x: 57031, y: 50.51, label: 'Gemini 4 Neon (medium)', slug: 'gemini-4-neon-medium', al: 'left', ao: 16 },
+          { x: 102481, y: 56.83, label: 'Gemini 4 Neon (high)', slug: 'gemini-4-neon-high', al: 'left', ao: 12 },
+          { x: 158003, y: 59.39, label: 'Gemini 4 Neon (xhigh)', slug: 'gemini-4-neon', al: 'top', ao: 12 } ] },
+      { name: 'Claude Sonnet 5.6', provider: 'Anthropic', points: [
+          { x: 24620, y: 45.92, label: 'Sonnet 5.6 (low)', tableLabel: 'Claude Sonnet 5.6 (low with fallback)', slug: 'claude-sonnet-5-6-low', al: 'bottom', ao: 8 },
+          { x: 32059, y: 49.07, label: 'Sonnet 5.6 (medium)', tableLabel: 'Claude Sonnet 5.6 (medium with fallback)', slug: 'claude-sonnet-5-6-medium', al: 'left', ao: 20 },
+          { x: 56733, y: 54.25, label: 'Sonnet 5.6 (high)', tableLabel: 'Claude Sonnet 5.6 (high with fallback)', slug: 'claude-sonnet-5-6-high', al: 'right', ao: 8 },
+          { x: 100345, y: 57.40, label: 'Sonnet 5.6 (xhigh)', tableLabel: 'Claude Sonnet 5.6 (xhigh with fallback)', slug: 'claude-sonnet-5-6-xhigh', al: 'right', ao: 8 },
+          { x: 223188, y: 59.31, label: 'Sonnet 5.6 (max)', tableLabel: 'Claude Sonnet 5.6 (max with fallback)', slug: 'claude-sonnet-5-6', al: 'right', ao: 8 } ] },
+      { name: 'Gemini 4 Carbon', provider: 'Google', points: [
+          { x: 92276, y: 50.29, label: 'Gemini 4 Carbon (low)', slug: 'gemini-4-carbon-low', al: 'bottom', ao: 20 },
+          { x: 114571, y: 53.47, label: 'Gemini 4 Carbon (medium)', slug: 'gemini-4-carbon-medium', al: 'bottom', ao: 8 },
+          { x: 133658, y: 55.32, label: 'Gemini 4 Carbon (high)', slug: 'gemini-4-carbon', al: 'bottom', ao: 8 } ] },
+      { name: 'Claude Opus 5.5', provider: 'Anthropic', points: [
+          { x: 23592, y: 31.77, label: 'Opus 5.5 (low)', tableLabel: 'Claude Opus 5.5 (low with fallback)', slug: 'claude-opus-5-5-low', al: 'bottom', ao: 8 },
+          { x: 53333, y: 44.71, label: 'Opus 5.5 (medium)', tableLabel: 'Claude Opus 5.5 (medium with fallback)', slug: 'claude-opus-5-5-medium', al: 'left', ao: 16 },
+          { x: 72909, y: 47.64, label: 'Opus 5.5 (high)', tableLabel: 'Claude Opus 5.5 (high with fallback)', slug: 'claude-opus-5-5-high', al: 'top', ao: 20 },
+          { x: 124859, y: 53.57, label: 'Opus 5.5 (xhigh)', tableLabel: 'Claude Opus 5.5 (xhigh with fallback)', slug: 'claude-opus-5-5-xhigh', al: 'top', ao: 20 },
+          { x: 201839, y: 55.13, label: 'Opus 5.5 (max)', tableLabel: 'Claude Opus 5.5 (max with fallback)', slug: 'claude-opus-5-5', al: 'bottom', ao: 20 } ] },
+      { name: 'GPT-6.2 Sol', provider: 'OpenAI', points: [
+          { x: 8092, y: 35.91, label: 'GPT-6.2 Sol (low)', slug: 'gpt-6-2-sol-low', al: 'left', ao: 8 },
+          { x: 16811, y: 47.89, label: 'GPT-6.2 Sol (medium)', slug: 'gpt-6-2-sol-medium', al: 'bottom', ao: 8 },
+          { x: 23859, y: 51.06, label: 'GPT-6.2 Sol (high)', slug: 'gpt-6-2-sol-high', al: 'left', ao: 8 },
+          { x: 27876, y: 51.79, label: 'GPT-6.2 Sol (xhigh)', slug: 'gpt-6-2-sol-xhigh', al: 'top', ao: 12 },
+          { x: 45378, y: 53.81, label: 'GPT-6.2 Sol (max)', slug: 'gpt-6-2-sol', al: 'top', ao: 12 } ] },
+      { name: 'Claude Sonnet 5.5', provider: 'Anthropic', points: [
+          { x: 38874, y: 27.87, label: 'Sonnet 5.5 (medium)', tableLabel: 'Claude Sonnet 5.5 (medium with fallback)', slug: 'claude-sonnet-5-5-medium', al: 'left', ao: 8 },
+          { x: 73076, y: 37.67, label: 'Sonnet 5.5 (high)', tableLabel: 'Claude Sonnet 5.5 (high with fallback)', slug: 'claude-sonnet-5-5-high', al: 'top', ao: 20 },
+          { x: 151507, y: 46.40, label: 'Sonnet 5.5 (xhigh)', tableLabel: 'Claude Sonnet 5.5 (xhigh with fallback)', slug: 'claude-sonnet-5-5-xhigh', al: 'right', ao: 8 },
+          { x: 349046, y: 52.20, label: 'Sonnet 5.5 (max)', tableLabel: 'Claude Sonnet 5.5 (max with fallback)', slug: 'claude-sonnet-5-5', al: 'top', ao: 8 } ] },
       { name: 'Gemini 4 Hydrogen', provider: 'Google', points: [
-          { x: 45689, y: 36.39, label: 'Gemini 4 Hydrogen (medium)', al: 'left', ao: 8 },
-          { x: 97321, y: 47.27, label: 'Gemini 4 Hydrogen (high)', al: 'bottom', ao: 8 },
-          { x: 172209, y: 50.89, label: 'Gemini 4 Hydrogen (xhigh)', al: 'bottom', ao: 8 } ] },
-      { name: 'GLM-5.4', provider: 'Z AI', open: true, points: [
-          { x: 47930, y: 26.55, label: 'GLM-5.4 (low)', al: 'bottom', ao: 8 },
-          { x: 86897, y: 37.17, label: 'GLM-5.4 (max)', al: 'bottom', ao: 10 } ] },
+          { x: 45689, y: 36.39, label: 'Gemini 4 Hydrogen (medium)', slug: 'gemini-4-hydrogen-medium', al: 'left', ao: 10 },
+          { x: 97321, y: 47.27, label: 'Gemini 4 Hydrogen (high)', slug: 'gemini-4-hydrogen-high', al: 'bottom', ao: 8 },
+          { x: 172209, y: 50.89, label: 'Gemini 4 Hydrogen (xhigh)', slug: 'gemini-4-hydrogen', al: 'bottom', ao: 8 } ] },
+      { name: 'GPT-6.1 Terra', provider: 'OpenAI', points: [
+          { x: 13722, y: 33.70, label: 'GPT-6.1 Terra (medium)', slug: 'gpt-6-1-terra-medium', al: 'left', ao: 8 },
+          { x: 20477, y: 37.93, label: 'GPT-6.1 Terra (high)', slug: 'gpt-6-1-terra-high', al: 'left', ao: 8 },
+          { x: 30217, y: 41.07, label: 'GPT-6.1 Terra (xhigh)', slug: 'gpt-6-1-terra-xhigh', al: 'left', ao: 20 },
+          { x: 66321, y: 47.06, label: 'GPT-6.1 Terra (max)', slug: 'gpt-6-1-terra', al: 'left', ao: 20 } ] },
+      { name: 'Kimi K3.2 Flash', provider: 'Kimi', points: [
+          { x: 65755, y: 27.87, label: 'Kimi K3.2 Flash (low)', slug: 'kimi-k3-2-flash-low', al: 'bottom', ao: 8 },
+          { x: 102889, y: 33.11, label: 'Kimi K3.2 Flash (medium)', slug: 'kimi-k3-2-flash-medium', al: 'bottom', ao: 20 },
+          { x: 139246, y: 39.47, label: 'Kimi K3.2 Flash (high)', slug: 'kimi-k3-2-flash-high', al: 'bottom', ao: 8 },
+          { x: 179618, y: 40.68, label: 'Kimi K3.2 Flash (xhigh)', slug: 'kimi-k3-2-flash-xhigh', al: 'right', ao: 8 },
+          { x: 296927, y: 43.65, label: 'Kimi K3.2 Flash (max)', slug: 'kimi-k3-2-flash', al: 'right', ao: 8 } ] },
       { name: 'MiniMax-M4', provider: 'MiniMax', points: [
-          { x: 132655, y: 37.83, label: 'MiniMax-M4 (low)', al: 'top', ao: 16 },
-          { x: 181863, y: 43.39, label: 'MiniMax-M4 (max)', al: 'top', ao: 12 } ] },
+          { x: 132655, y: 37.83, label: 'MiniMax-M4 (low)', slug: 'minimax-m4-low', al: 'top', ao: 20 },
+          { x: 181863, y: 43.39, label: 'MiniMax-M4 (max)', slug: 'minimax-m4', al: 'top', ao: 8 } ] },
       { name: 'Muse Wonder', provider: 'Meta', points: [
-          { x: 85938, y: 36.74, label: 'Muse Wonder (high)', al: 'top', ao: 8 },
-          { x: 116682, y: 40.31, label: 'Muse Wonder (max)', al: 'top', ao: 8 } ] },
-      { name: 'Muse Ember 1.1', provider: 'Meta', points: [
-          { x: 84327, y: 33.79, label: 'Muse Ember 1.1 (high)', al: 'left', ao: 8 },
-          { x: 103492, y: 35.70, label: 'Muse Ember 1.1 (xhigh)', al: 'right', ao: 8 },
-          { x: 114679, y: 37.37, label: 'Muse Ember 1.1 (max)', al: 'right', ao: 8 } ] },
+          { x: 85938, y: 36.74, label: 'Muse Wonder (high)', slug: 'muse-wonder-high', al: 'bottom', ao: 12 },
+          { x: 116682, y: 40.31, label: 'Muse Wonder (max)', slug: 'muse-wonder', al: 'top', ao: 8 } ] },
       { name: 'DeepSeek V4.1 Flash 1214', provider: 'DeepSeek', open: true, points: [
-          { x: 278777, y: 37.43, label: 'DeepSeek V4.1 Flash 1214 (high)', al: 'top', ao: 20 },
-          { x: 292420, y: 39.57, label: 'DeepSeek V4.1 Flash 1214 (max)', al: 'top', ao: 12 } ] },
-      { name: 'DeepSeek V4.1 Flash 1017', provider: 'DeepSeek', open: true, points: [
-          { x: 158585, y: 31.37, label: 'DeepSeek V4.1 Flash 1017 (max)', al: 'left', ao: 8 } ] }
+          { x: 278777, y: 37.43, label: 'DeepSeek V4.1 Flash 1214 (high)', slug: 'deepseek-v4-1-flash-1214-high', al: 'top', ao: 16 },
+          { x: 292420, y: 39.57, label: 'DeepSeek V4.1 Flash 1214 (max)', slug: 'deepseek-v4-1-flash', al: 'bottom', ao: 16 } ] },
+      { name: 'Muse Ember 1.1', provider: 'Meta', points: [
+          { x: 84327, y: 33.79, label: 'Muse Ember 1.1 (high)', slug: 'muse-ember-1-1-high', al: 'left', ao: 8 },
+          { x: 103492, y: 35.70, label: 'Muse Ember 1.1 (xhigh)', slug: 'muse-ember-1-1-xhigh', al: 'right', ao: 20 },
+          { x: 114679, y: 37.37, label: 'Muse Ember 1.1 (max)', slug: 'muse-ember-1-1', al: 'left', ao: 20 } ] },
+      { name: 'GLM-5.4', provider: 'Z AI', open: true, points: [
+          { x: 47930, y: 26.55, label: 'GLM-5.4 (low)', slug: 'glm-5-4-low', al: 'bottom', ao: 12 },
+          { x: 86897, y: 37.17, label: 'GLM-5.4 (max)', slug: 'glm-5-4', al: 'top', ao: 10 } ] },
+      { name: 'Grok 4.7', provider: 'SpaceXAI', points: [
+          { x: 51012, y: 27.88, label: 'Grok 4.7 (low)', slug: 'grok-4-7-low', al: 'top', ao: 20 },
+          { x: 108161, y: 33.69, label: 'Grok 4.7 (high)', slug: 'grok-4-7-high', al: 'right', ao: 8 },
+          { x: 126348, y: 34.39, label: 'Grok 4.7 (xhigh)', slug: 'grok-4-7', al: 'bottom', ao: 16 } ] },
+      { name: 'Claude Haiku 5.5', provider: 'Anthropic', points: [
+          { x: 109428, y: 26.26, label: 'Haiku 5.5 (high)', tableLabel: 'Claude Haiku 5.5 (high)', slug: 'claude-haiku-5-5-high', al: 'bottom', ao: 12 },
+          { x: 164089, y: 31.21, label: 'Haiku 5.5 (xhigh)', tableLabel: 'Claude Haiku 5.5 (xhigh)', slug: 'claude-haiku-5-5-xhigh', al: 'right', ao: 8 },
+          { x: 281270, y: 34.15, label: 'Haiku 5.5 (max)', tableLabel: 'Claude Haiku 5.5 (max)', slug: 'claude-haiku-5-5', al: 'right', ao: 8 } ] }
     ],
 
     singles: [
-      { x: 79826, y: 43.16, label: 'Kimi K3.1 Pro', provider: 'Kimi', open: true, al: 'left', ao: 8 },
-      { x: 296927, y: 43.65, label: 'Kimi K3.2 Flash', provider: 'Kimi', al: 'right', ao: 8 },
-      { x: 94251, y: 60.75, label: 'GPT-6.3 Astra (persistent)', provider: 'OpenAI', al: 'top', ao: 16 },
-      { x: 133609, y: 25.90, label: 'GLM-5.3-Flash', provider: 'Z AI', open: true, al: 'right', ao: 8 },
-      { x: 101327, y: 46.49, label: 'Muse Wonder Full (max)', provider: 'Meta', al: 'bottom', ao: 20 },
-      { x: 145645, y: 27.48, label: 'MiMo-V2.6-Pro', provider: 'Xiaomi', open: true, al: 'top', ao: 8 },
-      { x: 62792, y: 36.55, label: 'Step 5', provider: 'StepFun', al: 'left', ao: 8 },
-      { x: 195354, y: 35.07, label: 'Amazon Ergo', provider: 'Amazon', open: true, al: 'right', ao: 8 }
+      { x: 94251, y: 60.75, label: 'GPT-6.3 Astra (persistent)', slug: 'gpt-6-3-astra-persistent', provider: 'OpenAI', al: 'top', ao: 16 },
+      { x: 166047, y: 55.31, label: 'Gemini Helium (xhigh)', slug: 'gemini-helium', provider: 'Google', al: 'right', ao: 8 },
+      { x: 101327, y: 46.49, label: 'Muse Wonder Full (max)', slug: 'muse-wonder-full', provider: 'Meta', al: 'bottom', ao: 20 },
+      { x: 79826, y: 43.16, label: 'Kimi K3.1 Pro (max)', slug: 'kimi-k3-1-pro', provider: 'Kimi', open: true, al: 'left', ao: 8 },
+      { x: 62792, y: 36.55, label: 'Step 5', slug: 'step-5', provider: 'StepFun', al: 'left', ao: 10 },
+      { x: 195354, y: 35.07, label: 'Amazon Ergo', slug: 'amazon-ergo', provider: 'Amazon', open: true, al: 'right', ao: 10 },
+      { x: 158585, y: 31.37, label: 'DeepSeek V4.1 Flash 1017 (max)', slug: 'deepseek-v4-1-flash-1017', provider: 'DeepSeek', open: true, al: 'bottom', ao: 16 },
+      { x: 145645, y: 27.48, label: 'MiMo-V2.6-Pro', slug: 'mimo-v2-6-pro', provider: 'Xiaomi', open: true, al: 'right', ao: 8 },
+      { x: 133609, y: 25.90, label: 'GLM-5.3-Flash (max)', slug: 'glm-5-3-flash', provider: 'Z AI', open: true, al: 'right', ao: 8 }
     ],
 
     x: {
