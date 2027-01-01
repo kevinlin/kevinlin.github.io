@@ -389,8 +389,9 @@ td.num, th.num {
   // Key order is the legend order: five lead labs first, the rest alphabetical.
   // Colours start from Artificial Analysis' own legend; Anthropic and DeepSeek use their
   // brand hex instead. The dark values keep or lift the hue to clear 3:1 on the dark ground.
-  // SpaceXAI, Kimi and Z AI brand in plain black, which would be lost next to OpenAI, so
-  // they stay on AA's hues. Google stays green: its blue would be one blue too many.
+  // SpaceXAI, Kimi and Z AI brand in plain black, which would be lost next to OpenAI.
+  // SpaceXAI stays on AA's hue; AA's blues for Kimi and Z AI sat on top of Meta's, so
+  // those two take unused hues instead. Google stays green: its blue would be one blue too many.
   var PROVIDER_COLORS = {
     Anthropic: { light: '#d97757', dark: '#d97757' },
     OpenAI:    { light: '#1f1f1f', dark: '#e9e8e5' },
@@ -400,14 +401,14 @@ td.num, th.num {
     Alibaba:   { light: '#ff7018', dark: '#ff9550' },
     // AA's Amazon orange (#ff9900), darkened slightly for white.
     Amazon:    { light: '#d98200', dark: '#ff9900' },
-    Kimi:      { light: '#047afe', dark: '#4da6ff' },
+    Kimi:      { light: '#a21caf', dark: '#d868e4' },
     Meta:      { light: '#0064e0', dark: '#5aa9ff' },
     MiniMax:   { light: '#eb3568', dark: '#f56d92' },
     // AA's StepFun cyan (#00f5e7) washes out on white, so the light value is darkened.
     StepFun:   { light: '#00968c', dark: '#00f5e7' },
     Upstage:   { light: '#7c59f5', dark: '#a78bff' },
     Xiaomi:    { light: '#ff6900', dark: '#ff9a4d' },
-    'Z AI':    { light: '#1c7ff8', dark: '#6fb2ff' }
+    'Z AI':    { light: '#7a8500', dark: '#b9c832' }
   };
 
   var FONT_UI = '-apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", sans-serif';
