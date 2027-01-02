@@ -99,7 +99,12 @@
     "all-code-is-slop/structured-content.md",
     "homeric-epics/tools/tripo/",
     "all-code-is-slop/enterprise-question.md",
-    "secondary-schools/recommendation.md"
+    "secondary-schools/recommendation.md",
+    "top-projects-2026/rejected/",
+    "top-projects-2026/prompts/",
+    "top-projects-2026/analysis.md",
+    "top-projects-2026/source-top-projects-2026.md",
+    "top-projects-2026/structured-content.md"
   ],
   "collections": [
     {
@@ -456,6 +461,14 @@
       "section": "AI agents and engineering",
       "section_order": 10,
       "order": 160
+    },
+    {
+      "id": "top-projects-2026",
+      "title": "Top 5 Projects of 2026",
+      "description": "My five biggest projects of 2026, ranked by active days, commits and agent hours, drawn in five styles.",
+      "section": "AI agents and engineering",
+      "section_order": 10,
+      "order": 170
     }
   ],
   "entries": [
@@ -1699,6 +1712,61 @@
         "href=\"equity-accumulator.html": "href=\"../equity-accumulator/"
       },
       "date": "2026-12-07"
+    },
+    {
+      "id": "top-projects-2026-watercolour-road",
+      "source": "top-projects-2026/01-winding-roadmap-storybook-watercolor.png",
+      "destination": "top-projects-2026/watercolour-road.png",
+      "title": "Top 5 projects of 2026: watercolour road",
+      "collection": "top-projects-2026",
+      "order": 20,
+      "replacements": {},
+      "description": "The five projects as stops on a winding road, from sunrise to dusk. Agent hours are estimates.",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "top-projects-2026-lab-manual",
+      "source": "top-projects-2026/04-dense-modules-pop-laboratory.png",
+      "destination": "top-projects-2026/lab-manual.png",
+      "title": "Top 5 projects of 2026: lab manual",
+      "collection": "top-projects-2026",
+      "order": 50,
+      "replacements": {},
+      "description": "The five projects as exploded diagrams, with a bar chart of active days. Agent hours are estimates.",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "top-projects-2026-clay-podium",
+      "source": "top-projects-2026/06-hierarchical-layers-claymation.png",
+      "destination": "top-projects-2026/clay-podium.png",
+      "title": "Top 5 projects of 2026: clay podium",
+      "collection": "top-projects-2026",
+      "order": 30,
+      "replacements": {},
+      "description": "The five projects on a clay podium, tallest first. Agent hours are estimates.",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "top-projects-2026-star-chart",
+      "source": "top-projects-2026/07-hub-spoke-aged-academia.png",
+      "destination": "top-projects-2026/star-chart.png",
+      "title": "Top 5 projects of 2026: vintage star chart",
+      "collection": "top-projects-2026",
+      "order": 40,
+      "replacements": {},
+      "description": "The five projects as engraved planets around a sun. Agent hours are estimates.",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "top-projects-2026-neon-dashboard",
+      "source": "top-projects-2026/08-dashboard-cyberpunk-neon.png",
+      "destination": "top-projects-2026/neon-dashboard.png",
+      "title": "Top 5 projects of 2026: neon dashboard",
+      "collection": "top-projects-2026",
+      "order": 10,
+      "replacements": {},
+      "description": "The five projects as holographic panels wired to a glowing AI core. Agent hours are estimates.",
+      "date": "2027-01-02"
     }
   ]
 }
