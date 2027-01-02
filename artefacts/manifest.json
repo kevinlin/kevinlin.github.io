@@ -1175,7 +1175,7 @@
     },
     {
       "id": "structured-products-barrier-reverse-convertible",
-      "source": "structured-products/barrier-reverse-convertible.html",
+      "source": "financial-domain/structured-products/barrier-reverse-convertible.html",
       "destination": "structured-products/barrier-reverse-convertible/index.html",
       "title": "Barrier reverse convertible",
       "collection": "structured-products",
@@ -1296,7 +1296,7 @@
     },
     {
       "id": "structured-products-fixed-coupon-note",
-      "source": "structured-products/fixed-coupon-note.html",
+      "source": "financial-domain/structured-products/fixed-coupon-note.html",
       "destination": "structured-products/fixed-coupon-note/index.html",
       "title": "Fixed coupon note",
       "collection": "structured-products",
@@ -1317,7 +1317,7 @@
     },
     {
       "id": "structured-products-equity-linked-investment",
-      "source": "structured-products/equity-linked-investment.html",
+      "source": "financial-domain/structured-products/equity-linked-investment.html",
       "destination": "structured-products/equity-linked-investment/index.html",
       "title": "Equity-linked investment",
       "collection": "structured-products",
@@ -1338,7 +1338,7 @@
     },
     {
       "id": "structured-products-bonus-enhanced-note",
-      "source": "structured-products/bonus-enhanced-note.html",
+      "source": "financial-domain/structured-products/bonus-enhanced-note.html",
       "destination": "structured-products/bonus-enhanced-note/index.html",
       "title": "Bonus enhanced note",
       "collection": "structured-products",
@@ -1359,7 +1359,7 @@
     },
     {
       "id": "structured-products-equity-linked-note",
-      "source": "structured-products/equity-linked-note.html",
+      "source": "financial-domain/structured-products/equity-linked-note.html",
       "destination": "structured-products/equity-linked-note/index.html",
       "title": "Equity-linked note and knock-out ELN",
       "collection": "structured-products",
@@ -1380,7 +1380,7 @@
     },
     {
       "id": "structured-products-index",
-      "source": "structured-products/index.html",
+      "source": "financial-domain/structured-products/index.html",
       "destination": "structured-products/index.html",
       "title": "Structured products overview",
       "collection": "structured-products",
@@ -1402,7 +1402,7 @@
     },
     {
       "id": "structured-products-currency-linked-investment",
-      "source": "fx/currency-linked-investment.html",
+      "source": "financial-domain/fx/currency-linked-investment.html",
       "destination": "structured-products/currency-linked-investment/index.html",
       "title": "Currency-linked investment",
       "collection": "fx",
@@ -1418,7 +1418,7 @@
     },
     {
       "id": "structured-products-fx-accumulator",
-      "source": "fx/fx-accumulator.html",
+      "source": "financial-domain/fx/fx-accumulator.html",
       "destination": "structured-products/fx-accumulator/index.html",
       "title": "FX accumulator and TARF",
       "collection": "fx",
@@ -1433,7 +1433,7 @@
     },
     {
       "id": "structured-products-fx-basics",
-      "source": "fx/fx-basics.html",
+      "source": "financial-domain/fx/fx-basics.html",
       "destination": "structured-products/fx-basics/index.html",
       "title": "Foreign exchange basics",
       "collection": "fx",
@@ -1448,7 +1448,7 @@
     },
     {
       "id": "structured-products-tokenized-gold",
-      "source": "fx/tokenized-gold.html",
+      "source": "financial-domain/fx/tokenized-gold.html",
       "destination": "structured-products/tokenized-gold/index.html",
       "title": "Tokenized gold",
       "collection": "fx",
@@ -1606,7 +1606,7 @@
     },
     {
       "id": "structured-products-booster-note",
-      "source": "structured-products/booster-note.html",
+      "source": "financial-domain/structured-products/booster-note.html",
       "destination": "structured-products/booster-note/index.html",
       "title": "Booster: leveraged participation note",
       "collection": "structured-products",
@@ -1627,7 +1627,7 @@
     },
     {
       "id": "structured-products-digital-note",
-      "source": "structured-products/digital-note.html",
+      "source": "financial-domain/structured-products/digital-note.html",
       "destination": "structured-products/digital-note/index.html",
       "title": "Digital note and digital coupon note",
       "collection": "structured-products",
@@ -1648,7 +1648,7 @@
     },
     {
       "id": "structured-products-equity-accumulator",
-      "source": "structured-products/equity-accumulator.html",
+      "source": "financial-domain/structured-products/equity-accumulator.html",
       "destination": "structured-products/equity-accumulator/index.html",
       "title": "Equity accumulators and decumulators",
       "collection": "structured-products",
@@ -1670,7 +1670,7 @@
     },
     {
       "id": "structured-products-step-down-autocallable-note",
-      "source": "structured-products/step-down-autocallable-note.html",
+      "source": "financial-domain/structured-products/step-down-autocallable-note.html",
       "destination": "structured-products/step-down-autocallable-note/index.html",
       "title": "Step-down autocallable note",
       "collection": "structured-products",
