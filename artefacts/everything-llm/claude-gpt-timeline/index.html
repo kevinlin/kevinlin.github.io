@@ -230,7 +230,7 @@
 
 <div class="wrap">
   <header>
-    <p class="eyebrow"><span class="caret" aria-hidden="true"></span>Frontier model releases · Mar 2024 — Sep 2026</p>
+    <p class="eyebrow"><span class="caret" aria-hidden="true"></span>Frontier model releases · Mar 2024 — Dec 2026</p>
     <h1><span class="a">Claude</span> <span class="op">vs</span> <span class="b">GPT</span><br>release cadence</h1>
     <p class="lede">Claude at Sonnet tier and above, from Claude 3 onward, plots <b><span class="only-h">above the line</span><span class="only-v">in amber, on round markers</span></b>. Full-size GPT and o‑series releases, from GPT‑4o onward, plot <b><span class="only-h">below it</span><span class="only-v">in mint, on square ones</span></b>. Position along the axis is the actual date, so the crowding at the <span class="only-h">right</span><span class="only-v">end</span> is the acceleration itself. The figure after each date is the gap in days since that lab's previous release.</p>
     <div class="stats" id="stats"></div>
@@ -251,7 +251,7 @@
 
 <footer>
   <div class="rule">
-    <b>Scope</b><br>Claude entries start at Claude 3 and exclude the Haiku tier. GPT entries start at GPT‑4o and include the o‑series reasoning models, the Astra tier, and the Sol tier below it. They exclude mini, nano, the pro variants (o1‑pro, o3‑pro), and the cheaper Terra and Luna tiers. Dates are announcement dates, which occasionally run ahead of general availability. o3 was previewed on 20 Dec 2024; its 16 Apr 2025 release is plotted.<br><br>
+    <b>Scope</b><br>Claude entries start at Claude 3 and exclude the Haiku tier. GPT entries start at GPT‑4o and include the o‑series reasoning models, the Astra tier, and the Sol tier below it. They exclude mini, nano, the pro variants (o1‑pro, o3‑pro), the cheaper Terra and Luna tiers, and approval-only specialist models (the Cyber line, GPT‑6 Rosalind, GPT‑Ada). Dates are announcement dates, which occasionally run ahead of general availability. o3 was previewed on 20 Dec 2024; its 16 Apr 2025 release is plotted.<br><br>
     <b>Three asterisks</b><br>GPT‑5.3 shipped only as GPT‑5.3‑Codex on 5 Feb 2026. GPT‑5.6 Sol went to a limited government-approved preview on 26 Jun 2026 and public on 9 Jul 2026; the public date is plotted. GPT‑6 Astra went to approved users on 3 Sep 2026 and public on 4 Sep; again the public date is plotted. Claude Fable 5 and Mythos 5 launched 9 Jun 2026, were suspended 12 Jun under a US export-control directive, and returned 1 Jul.
   </div>
 </footer>
@@ -274,7 +274,10 @@ const claude = [
   ["2026-06-30","Claude Sonnet 5"],
   ["2026-07-24","Claude Opus 5"],
   ["2026-09-01","Claude Fable 5.1 & Mythos 5.1"],
-  ["2026-09-22","Claude Opus 5.5"]
+  ["2026-09-22","Claude Opus 5.5"],
+  ["2026-09-28","Claude Sonnet 5.5"],
+  ["2026-11-09","Claude Fable 5.2 & Mythos 5.2"],
+  ["2026-12-21","Claude Opus 5.6 & Sonnet 5.6"]
 ];
 const gpt = [
   ["2024-05-13","GPT-4o"],
@@ -291,15 +294,18 @@ const gpt = [
   ["2026-04-23","GPT-5.5"],
   ["2026-07-09","GPT-5.6 Sol"],
   ["2026-09-04","GPT-6 Astra"],
-  ["2026-09-22","GPT-6 Sol"]
+  ["2026-09-22","GPT-6 Sol"],
+  ["2026-09-29","GPT-6.1 Sol"],
+  ["2026-11-17","GPT-6.2 Astra & Sol"],
+  ["2026-12-11","GPT-6.3 Astra"]
 ];
 
-const START = new Date("2024-01-15"), END = new Date("2026-10-15");
+const START = new Date("2024-01-15"), END = new Date("2027-01-31");
 const dayOf = d => (new Date(d) - START) / 86400000;
 const SPAN = dayOf(END);
 
 // horizontal layout constants
-const H_PPD = 3.0, H_PAD_L = 46, H_PAD_R = 210, H_MID = 240, H_HEIGHT = 480, H_ROW = 40, H_LIFT = 28, H_LABEL_W = 176;
+const H_PPD = 3.0, H_PAD_L = 46, H_PAD_R = 210, H_MID = 240, H_HEIGHT = 480, H_ROW = 40, H_LIFT = 28, H_LABEL_W = 232;
 // vertical layout constants
 const V_PPD = 1.05, V_PAD_T = 56, V_PAD_B = 64, V_RAIL = 46, V_MIN_GAP = 58, V_STEM = 16;
 
@@ -383,7 +389,7 @@ function renderHorizontal(){
     }
     m = new Date(m.getFullYear(), m.getMonth() + 1, 1);
   }
-  for (let y = 2024; y <= 2026; y++){
+  for (let y = 2024; y <= END.getFullYear(); y++){
     const x = dayOf(`${y}-01-01`) * H_PPD + H_PAD_L;
     if (x < 0) continue;
     const line = document.createElement("div");
@@ -479,7 +485,7 @@ function renderVertical(){
     }
     m = new Date(m.getFullYear(), m.getMonth() + 1, 1);
   }
-  for (let yr = 2024; yr <= 2026; yr++){
+  for (let yr = 2024; yr <= END.getFullYear(); yr++){
     const y = yOfDay(dayOf(`${yr}-01-01`));
     if (y < 0) continue;
     const line = document.createElement("div");
