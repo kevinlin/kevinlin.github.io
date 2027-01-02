@@ -765,19 +765,6 @@
       "date": "2027-01-02"
     },
     {
-      "id": "everything-llm-swe-bench-pro-by-lab",
-      "source": "everything-llm/swe_bench_pro_by_lab.html",
-      "destination": "everything-llm/swe-bench-pro-by-lab/index.html",
-      "title": "SWE-Bench Pro benchmark by frontier model labs",
-      "collection": "everything-llm",
-      "order": 3,
-      "replacements": {
-        "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js": "../../vendor/chart.umd.min.js"
-      },
-      "description": "Flagship models from six labs by release date, with vendor-reported and independently verified scores drawn separately.",
-      "date": "2026-09-27"
-    },
-    {
       "id": "everything-llm-copilot-perf-vs-price",
       "source": "everything-llm/copilot-perf-vs-price.html",
       "destination": "everything-llm/copilot-perf-vs-price/index.html",
@@ -856,17 +843,6 @@
       "replacements": {},
       "description": "AI reaches for digital transformation and platform economy because the pattern is common, not because it fits. Five rules for using it in strategy anyway.",
       "date": "2026-04-27"
-    },
-    {
-      "id": "everything-llm-20260611-claude-fable-5-raw-v3",
-      "source": "everything-llm/20260611_claude-fable-5-raw-v3.md",
-      "destination": "everything-llm/20260611-claude-fable-5-raw-v3/index.html",
-      "title": "Research notes: what people say about Claude Fable 5 (June 2026)",
-      "collection": "everything-llm",
-      "order": 100,
-      "replacements": {},
-      "description": "Raw last30days run for June 2026: ranked evidence from Hacker News, Reddit, and YouTube. Untrusted source text, kept as collected.",
-      "date": "2026-08-01"
     },
     {
       "id": "everything-llm-claude-gpt-timeline",
